@@ -1,0 +1,1025 @@
+[gml_api]
+module GMPlayFabParty;
+
+// PlayFab Party Extension Generator API.
+// Native asynchronous Party state changes are delivered through GMFunction callbacks.
+// Dynamic results use StructStream and ArrayStream; no JSON or legacy packed buffers.
+
+// =============================================================================
+// Data structures
+// =============================================================================
+
+[global]
+class `[[PartyRegionInfo]]` prototype Object
+{
+    [field] property region_name : string { get; set; }
+    [field] property round_trip_latency_in_milliseconds : uint32 { get; set; }
+}
+
+[global]
+class `[[PartyAudioDeviceSelection]]` prototype Object
+{
+    [field, type_hint=`PartyAudioDeviceSelectionType`]
+    property selection_type : int32 { get; set; }
+    [field] property selection_context : string { get; set; }
+    [field] property device_id : string { get; set; }
+}
+
+[global]
+class `[[PartyTextToSpeechProfileInfo]]` prototype Object
+{
+    [field, type_hint=`PartyGender`]
+    property gender : int32 { get; set; }
+    [field] property identifier : string { get; set; }
+    [field] property language_code : string { get; set; }
+    [field] property name : string { get; set; }
+}
+
+[global]
+class `[[PartyEndpointInfo]]` prototype Object
+{
+    [field] property uid : uint32 { get; set; }
+    [field] property entity_id : string { get; set; }
+}
+
+[global]
+class `[[PartyInvitationInfo]]` prototype Object
+{
+    [field] property creator_entity_id : string { get; set; }
+    [field,type_hint=`string[]`] property entity_ids : gmval { get; set; }
+    [field] property identifier : string { get; set; }
+    [field, type_hint=`PartyInvitationRevocability`]
+    property revocability : int32 { get; set; }
+}
+
+[global]
+class `[[PartyNetworkConfigurationInfo]]` prototype Object
+{
+    [field] property max_user_count : uint32 { get; set; }
+    [field] property max_device_count : uint32 { get; set; }
+    [field] property max_users_per_device_count : uint32 { get; set; }
+    [field] property max_devices_per_user_count : uint32 { get; set; }
+    [field] property max_endpoints_per_device_count : uint32 { get; set; }
+    [field, type_hint=`PartyDirectPeerConnectivityOptions`]
+    property direct_peer_connectivity_options : int32 { get; set; }
+}
+
+[global]
+class `[[PartyNetworkStatisticsInfo]]` prototype Object
+{
+    [field] property average_relay_server_round_trip_latency_in_milliseconds : int64 { get; set; }
+    [field] property sent_protocol_packets : int64 { get; set; }
+    [field] property sent_protocol_bytes : int64 { get; set; }
+    [field] property retried_protocol_packets : int64 { get; set; }
+    [field] property retried_protocol_bytes : int64 { get; set; }
+    [field] property dropped_protocol_packets : int64 { get; set; }
+    [field] property received_protocol_packets : int64 { get; set; }
+    [field] property received_protocol_bytes : int64 { get; set; }
+    [field] property currently_queued_send_messages : int64 { get; set; }
+    [field] property currently_queued_send_message_bytes : int64 { get; set; }
+    [field] property currently_active_send_messages : int64 { get; set; }
+    [field] property currently_active_send_message_bytes : int64 { get; set; }
+    [field] property timed_out_send_messages : int64 { get; set; }
+    [field] property timed_out_send_message_bytes : int64 { get; set; }
+    [field] property canceled_send_messages : int64 { get; set; }
+    [field] property canceled_send_message_bytes : int64 { get; set; }
+}
+
+[global]
+class `[[PartyEndpointStatisticsInfo]]` prototype Object
+{
+    [field] property currently_queued_send_messages : int64 { get; set; }
+    [field] property currently_queued_send_message_bytes : int64 { get; set; }
+    [field] property currently_active_send_messages : int64 { get; set; }
+    [field] property currently_active_send_message_bytes : int64 { get; set; }
+    [field] property timed_out_send_messages : int64 { get; set; }
+    [field] property timed_out_send_message_bytes : int64 { get; set; }
+    [field] property canceled_send_messages : int64 { get; set; }
+    [field] property canceled_send_message_bytes : int64 { get; set; }
+    [field] property average_device_round_trip_latency_in_milliseconds : int64 { get; set; }
+}
+
+[global]
+class `[[PartyMessageInfo]]` prototype Object
+{
+    [field] property available : bool { get; set; }
+    [field, type_hint=`PartyEndpointInfo`]
+    property sender_endpoint : gmval { get; set; }
+    [field, type_hint=`PartyEndpointInfo[]`]
+    property receiver_endpoints : gmval { get; set; }
+    [field, type_hint=`PartyMessageReceivedOptions`]
+    property options : int32 { get; set; }
+    [field] property size : uint32 { get; set; }
+}
+
+[global]
+class `[[PartyInvitationConfiguration]]` prototype Object
+{
+    [field, type_hint=`string[]`] property entity_ids : gmval { get; set; }
+    [field] property identifier : string { get; set; }
+    [field, type_hint=`PartyInvitationRevocability`]
+    property revocability : int32 { get; set; }
+}
+
+[global]
+class `[[PartyNetworkConfiguration]]` prototype Object
+{
+    [field] property max_user_count : uint32 { get; set; }
+    [field] property max_device_count : uint32 { get; set; }
+    [field] property max_users_per_device_count : uint32 { get; set; }
+    [field] property max_devices_per_user_count : uint32 { get; set; }
+    [field] property max_endpoints_per_device_count : uint32 { get; set; }
+    [field, type_hint=`PartyDirectPeerConnectivityOptions`]
+    property direct_peer_connectivity_options : int32 { get; set; }
+}
+
+[global]
+class `[[PartyAudioFormatConfiguration]]` prototype Object
+{
+    [field] property samples_per_second : uint32 { get; set; }
+    [field] property channel_mask : uint32 { get; set; }
+    [field] property channel_count : uint32 { get; set; }
+    [field] property bits_per_sample : uint32 { get; set; }
+    [field, type_hint=`PartyAudioSampleType`]
+    property sample_type : int32 { get; set; }
+    [field] property interleaved : bool { get; set; }
+    [field] property max_total_audio_buffer_size_in_milliseconds : uint32 { get; set; }
+}
+
+// =============================================================================
+// Core
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_last_error(): int32;
+
+[global, bind = typed_gml]
+function playfab_party_get_error_message(error: int32): string;
+
+[global, bind = typed_gml]
+function playfab_party_initialize(title_id: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_cleanup(): unit;
+
+// True between a successful playfab_party_initialize and playfab_party_cleanup.
+[global, bind = typed_gml]
+function playfab_party_is_initialized(): bool;
+
+// Called by GameMaker when the game ends: stops the Party thread and cleans up (games don't call it).
+[global, bind = typed_gml, finish_fn]
+function playfab_party_extension_finish(): unit;
+
+[global, bind = typed_gml, type_hint=`PartyRegionInfo[]`]
+function playfab_party_get_regions(): gmval;
+
+// =============================================================================
+// Local user
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_create_local_user(entity_id: string, entity_token: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_user_get_entity_id(): string;
+
+[global, bind = typed_gml]
+function playfab_party_local_user_update_entity_token(entity_token: string): bool;
+
+// =============================================================================
+// Local chat control
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_create_local_chat_control(language_code: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_destroy_local_chat_control(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_entity_id(): string;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_synthesize_text_to_speech(
+    [type_hint=`PartySynthesizeTextToSpeechType`] type: int32,
+    text: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_audio_input(
+    [type_hint=`PartyAudioDeviceSelectionType`] selection_type: int32,
+    device_id: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_audio_output(
+    [type_hint=`PartyAudioDeviceSelectionType`] selection_type: int32,
+    device_id: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_populate_available_text_to_speech_profiles(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_text_chat_options(
+    [type_hint=`PartyTextChatOptions`] options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_voice_audio_options(
+    [type_hint=`PartyVoiceAudioOptions`] options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_language(language_code: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_audio_encoder_bitrate(bitrate: uint32): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_incoming_audio_muted(
+    chat_control_entity_id: string,
+    muted: bool
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_incoming_audio_muted(
+    chat_control_entity_id: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_incoming_text_muted(
+    chat_control_entity_id: string,
+    muted: bool
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_incoming_text_muted(
+    chat_control_entity_id: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_permissions(
+    chat_control_entity_id: string,
+    [type_hint=`PartyChatPermissionOptions`] options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_permissions(
+    chat_control_entity_id: string
+): int32;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_audio_input_muted(muted: bool): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_input_muted(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_text_to_speech_profile(
+    [type_hint=`PartySynthesizeTextToSpeechType`] type: int32,
+    profile_identifier: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_transcription_options(
+    [type_hint=`PartyVoiceChatTranscriptionOptions`] options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_send_text(
+    [type_hint=`string[]`] target_chat_control_entity_ids: gmval,
+    text: string
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_configure_audio_manipulation_voice_stream(
+    [type_hint=`PartyAudioFormatConfiguration`] configuration
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_configure_audio_manipulation_capture_stream(
+    [type_hint=`PartyAudioFormatConfiguration`] configuration
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_configure_audio_manipulation_render_stream(
+    [type_hint=`PartyAudioFormatConfiguration`] configuration
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_manipulation_voice_stream(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_manipulation_capture_stream(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_manipulation_render_stream(): bool;
+
+[global, bind = typed_gml, type_hint=`PartyAudioDeviceSelection`]
+function playfab_party_local_chat_control_get_audio_input(): gmval;
+
+[global, bind = typed_gml, type_hint=`PartyAudioDeviceSelection`]
+function playfab_party_local_chat_control_get_audio_output(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_set_audio_render_volume(
+    chat_control_entity_id: string,
+    volume: real
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_render_volume(
+    chat_control_entity_id: string
+): real;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_available_text_to_speech_profiles_count(): uint32;
+
+[global, bind = typed_gml, type_hint=`PartyTextToSpeechProfileInfo`]
+function playfab_party_local_chat_control_get_available_text_to_speech_profiles(index: uint32): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_language(): string;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_local_chat_indicator(): int32;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_chat_indicator(
+    chat_control_entity_id: string
+): int32;
+
+[global, bind = typed_gml]
+function playfab_party_local_chat_control_get_audio_encoder_bitrate(): uint32;
+
+// =============================================================================
+// Network
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_create_new_network(
+    [type_hint=`PartyInvitationConfiguration`] invitation_configuration,
+    [type_hint=`PartyNetworkConfiguration`] network_configuration
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_connect_to_network(serialized_network_descriptor: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_remove_local_user(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_create_invitation(
+    identifier: string,
+    [type_hint=`PartyInvitationRevocability`] revocability: int32,
+    [type_hint=`string[]`] entity_ids: gmval
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_revoke_invitation(): bool;
+
+[global, bind = typed_gml, type_hint=`PartyInvitationInfo[]`]
+function playfab_party_network_get_invitations(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_network_destroy_endpoint(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_leave_network(): bool;
+
+[global, bind = typed_gml, type_hint=`PartyEndpointInfo[]`]
+function playfab_party_network_get_endpoints(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_network_get_network_descriptor(): string;
+
+[global, bind = typed_gml, type_hint=`PartyNetworkConfigurationInfo`]
+function playfab_party_network_get_network_configuration(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_network_kick_device(chat_control_entity_id: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_kick_user(entity_id: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_disconnect_chat_control(): bool;
+
+[global, bind = typed_gml, type_hint=`string[]`]
+function playfab_party_network_get_chat_controls(): gmval;
+
+[global, bind = typed_gml, type_hint=`PartyNetworkStatisticsInfo`]
+function playfab_party_network_get_network_statistics(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_network_get_device_connection_type(
+    chat_control_entity_id: string
+): int32;
+
+[global, bind = typed_gml]
+function playfab_party_network_authenticate_local_user(invitation_identifier: string): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_connect_chat_control(): bool;
+
+[global, bind = typed_gml]
+function playfab_party_network_create_endpoint(): bool;
+
+// =============================================================================
+// Endpoint messages
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_endpoint_send_message(
+    [type_hint=buffer] data: gmval,
+    data_length: uint32,
+    [type_hint=`PartySendMessageOptions`] delivery_options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_endpoint_send_message_ext(
+    [type_hint=`uint32[]`] endpoint_uids: gmval,
+    [type_hint=buffer] data: gmval,
+    data_length: uint32,
+    [type_hint=`PartySendMessageOptions`] delivery_options: int32
+): bool;
+
+[global, bind = typed_gml]
+function playfab_party_endpoint_flush_messages(
+    [type_hint=`uint32[]`] endpoint_uids: gmval
+): bool;
+
+[global, bind = typed_gml, type_hint=`PartyEndpointStatisticsInfo`]
+function playfab_party_endpoint_get_endpoint_statistics(
+    [type_hint=`uint32[]`] endpoint_uids: gmval
+): gmval;
+
+[global, bind = typed_gml, type_hint=`PartyMessageInfo`]
+function playfab_party_info_message(): gmval;
+
+[global, bind = typed_gml]
+function playfab_party_read_message(
+    [type_hint=buffer] output: gmval,
+    offset: uint32
+): uint32;
+
+[global, bind = typed_gml]
+function playfab_party_read_message_done(): unit;
+
+[global, bind = typed_gml]
+function playfab_party_read_messages_clear(): unit;
+
+// Older API, now a no-op: a Party thread processes state changes and every event reaches GML through the callbacks.
+[global, bind = typed_gml]
+function playfab_party_processing_state_changes(): bool;
+
+// =============================================================================
+// Callback subscriptions
+// =============================================================================
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_regions_changed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_destroy_local_user_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_create_new_network(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_connect_to_network_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_create_endpoint_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_endpoint_created(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_endpoint_destroyed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_chat_text_received(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_authenticate_local_user_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_local_user_removed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_leave_network_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_network_destroyed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_network_configuration_made_available(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_remote_device_created(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_remote_device_joined_network(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_remote_device_destroyed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_remote_device_left_network(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_chat_control_joined_network(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_chat_control_left_network(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_chat_control_destroyed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_chat_control_created(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_connect_chat_control_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_create_chat_control_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_local_chat_audio_input_changed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_set_chat_audio_input_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_set_chat_audio_output_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_local_chat_audio_output_changed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_voice_chat_transcription_received(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_set_transcription_options_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_synthesize_text_to_speech_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_set_text_to_speech_profile_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_set_language_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_invitation_created(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_populate_available_text_to_speech_profiles_completed(callback: func): unit;
+
+[global, bind = typed_gml]
+function playfab_party_set_callback_unknown_state_change(callback: func): unit;
+
+// A message arrived ({sender_uid, sender_entity_id, size, options, queued}); read it with playfab_party_read_message.
+[global, bind = typed_gml]
+function playfab_party_set_callback_endpoint_message_received(callback: func): unit;
+
+// =============================================================================
+// Limits and constants
+// =============================================================================
+
+[global, bind = typed_gml]
+const PARTY_MAX_NETWORK_CONFIGURATION_MAX_DEVICE_COUNT : uint32 = 128;
+
+[global, bind = typed_gml]
+const PARTY_MAX_DIRECT_PEER_CONNECTIONS_PER_DEVICE : uint32 = 7;
+
+[global, bind = typed_gml]
+const PARTY_MAX_NETWORK_CONFIGURATION_MAX_ENDPOINTS_PER_DEVICE_COUNT : uint32 = 32;
+
+[global, bind = typed_gml]
+const PARTY_MAX_LOCAL_USERS_PER_DEVICE_COUNT : uint32 = 8;
+
+[global, bind = typed_gml]
+const PARTY_OPAQUE_CONNECTION_INFORMATION_BYTE_COUNT : uint32 = 300;
+
+[global, bind = typed_gml]
+const PARTY_MAX_INVITATION_IDENTIFIER_STRING_LENGTH : uint32 = 127;
+
+[global, bind = typed_gml]
+const PARTY_MAX_INVITATION_ENTITY_ID_COUNT : uint32 = 1024;
+
+[global, bind = typed_gml]
+const PARTY_MAX_ENTITY_ID_STRING_LENGTH : uint32 = 20;
+
+[global, bind = typed_gml]
+const PARTY_NETWORK_IDENTIFIER_STRING_LENGTH : uint32 = 36;
+
+[global, bind = typed_gml]
+const PARTY_MAX_REGION_NAME_STRING_LENGTH : uint32 = 19;
+
+[global, bind = typed_gml]
+const PARTY_MAX_SERIALIZED_NETWORK_DESCRIPTOR_STRING_LENGTH : uint32 = 448;
+
+[global, bind = typed_gml]
+const PARTY_MAX_AUDIO_DEVICE_IDENTIFIER_STRING_LENGTH : uint32 = 999;
+
+[global, bind = typed_gml]
+const PARTY_MAX_LANGUAGE_CODE_STRING_LENGTH : uint32 = 84;
+
+[global, bind = typed_gml]
+const PARTY_MAX_CHAT_TEXT_MESSAGE_STRING_LENGTH : uint32 = 1023;
+
+[global, bind = typed_gml]
+const PARTY_MAX_CHAT_TRANSCRIPTION_MESSAGE_STRING_LENGTH : uint32 = 1023;
+
+[global, bind = typed_gml]
+const PARTY_MAX_TEXT_TO_SPEECH_PROFILE_IDENTIFIER_STRING_LENGTH : uint32 = 255;
+
+[global, bind = typed_gml]
+const PARTY_MAX_TEXT_TO_SPEECH_PROFILE_NAME_STRING_LENGTH : uint32 = 127;
+
+[global, bind = typed_gml]
+const PARTY_MAX_TEXT_TO_SPEECH_INPUT_STRING_LENGTH : uint32 = 1023;
+
+//[global, bind = typed_gml]
+//const PARTY_ANY_PROCESSOR : uint64 = 0xffffffffffffffff;
+
+[global, bind = typed_gml]
+const PARTY_MIN_SEND_MESSAGE_QUEUING_PRIORITY : int32 = -5;
+
+[global, bind = typed_gml]
+const PARTY_CHAT_SEND_MESSAGE_QUEUING_PRIORITY : int32 = -3;
+
+[global, bind = typed_gml]
+const PARTY_DEFAULT_SEND_MESSAGE_QUEUING_PRIORITY : int32 = 0;
+
+[global, bind = typed_gml]
+const PARTY_MAX_SEND_MESSAGE_QUEUING_PRIORITY : int32 = 5;
+
+[global, bind = typed_gml]
+enum PartyStateChangeType : int32 {
+    REGIONS_CHANGED = 0,
+    DESTROY_LOCAL_USER_COMPLETED = 1,
+    CREATE_NEW_NETWORK_COMPLETED = 2,
+    CONNECT_TO_NETWORK_COMPLETED = 3,
+    AUTHENTICATE_LOCAL_USER_COMPLETED = 4,
+    NETWORK_CONFIGURATION_MADE_AVAILABLE = 5,
+    NETWORK_DESCRIPTOR_CHANGED = 6,
+    LOCAL_USER_REMOVED = 7,
+    REMOVE_LOCAL_USER_COMPLETED = 8,
+    LOCAL_USER_KICKED = 9,
+    CREATE_ENDPOINT_COMPLETED = 10,
+    DESTROY_ENDPOINT_COMPLETED = 11,
+    ENDPOINT_CREATED = 12,
+    ENDPOINT_DESTROYED = 13,
+    REMOTE_DEVICE_CREATED = 14,
+    REMOTE_DEVICE_DESTROYED = 15,
+    REMOTE_DEVICE_JOINED_NETWORK = 16,
+    REMOTE_DEVICE_LEFT_NETWORK = 17,
+    DEVICE_PROPERTIES_CHANGED = 18,
+    LEAVE_NETWORK_COMPLETED = 19,
+    NETWORK_DESTROYED = 20,
+    ENDPOINT_MESSAGE_RECEIVED = 21,
+    DATA_BUFFERS_RETURNED = 22,
+    ENDPOINT_PROPERTIES_CHANGED = 23,
+    SYNCHRONIZE_MESSAGES_BETWEEN_ENDPOINTS_COMPLETED = 26,
+    NETWORK_PROPERTIES_CHANGED = 27,
+    KICK_DEVICE_COMPLETED = 28,
+    KICK_USER_COMPLETED = 29,
+    CREATE_CHAT_CONTROL_COMPLETED = 31,
+    DESTROY_CHAT_CONTROL_COMPLETED = 32,
+    CHAT_CONTROL_CREATED = 33,
+    CHAT_CONTROL_DESTROYED = 34,
+    SET_CHAT_AUDIO_ENCODER_BITRATE_COMPLETED = 35,
+    CHAT_TEXT_RECEIVED = 36,
+    VOICE_CHAT_TRANSCRIPTION_RECEIVED = 37,
+    SET_CHAT_AUDIO_INPUT_COMPLETED = 38,
+    SET_CHAT_AUDIO_OUTPUT_COMPLETED = 39,
+    LOCAL_CHAT_AUDIO_INPUT_CHANGED = 40,
+    LOCAL_CHAT_AUDIO_OUTPUT_CHANGED = 41,
+    SET_TEXT_TO_SPEECH_PROFILE_COMPLETED = 42,
+    SYNTHESIZE_TEXT_TO_SPEECH_COMPLETED = 43,
+    CHAT_CONTROL_PROPERTIES_CHANGED = 45,
+    CHAT_CONTROL_JOINED_NETWORK = 46,
+    CHAT_CONTROL_LEFT_NETWORK = 47,
+    CONNECT_CHAT_CONTROL_COMPLETED = 48,
+    DISCONNECT_CHAT_CONTROL_COMPLETED = 49,
+    POPULATE_AVAILABLE_TEXT_TO_SPEECH_PROFILES_COMPLETED = 50,
+    CREATE_INVITATION_COMPLETED = 51,
+    REVOKE_INVITATION_COMPLETED = 52,
+    INVITATION_CREATED = 53,
+    INVITATION_DESTROYED = 54,
+    SET_LANGUAGE_COMPLETED = 55,
+    SET_TRANSCRIPTION_OPTIONS_COMPLETED = 56,
+    SET_TEXT_CHAT_OPTIONS_COMPLETED = 57,
+    CONFIGURE_AUDIO_MANIPULATION_VOICE_STREAM_COMPLETED = 58,
+    CONFIGURE_AUDIO_MANIPULATION_CAPTURE_STREAM_COMPLETED = 59,
+    CONFIGURE_AUDIO_MANIPULATION_RENDER_STREAM_COMPLETED = 60,
+}
+
+[global, bind = typed_gml]
+enum PartyStateChangeResult : int32 {
+    PARTY_STATE_CHANGE_RESULT_SUCCEEDED = 0,
+    PARTY_STATE_CHANGE_RESULT_UNKNOWN_ERROR = 1,
+    PARTY_STATE_CHANGE_RESULT_CANCELED_BY_TITLE = 2,
+    PARTY_STATE_CHANGE_RESULT_INTERNET_CONNECTIVITY_ERROR = 3,
+    PARTY_STATE_CHANGE_RESULT_PARTY_SERVICE_ERROR = 4,
+    PARTY_STATE_CHANGE_RESULT_NO_SERVERS_AVAILABLE = 5,
+    PARTY_STATE_CHANGE_RESULT_USER_NOT_AUTHORIZED = 6,
+    PARTY_STATE_CHANGE_RESULT_USER_CREATE_NETWORK_THROTTLED = 7,
+    PARTY_STATE_CHANGE_RESULT_TITLE_NOT_ENABLED_FOR_PARTY = 8,
+    PARTY_STATE_CHANGE_RESULT_NETWORK_LIMIT_REACHED = 10,
+    PARTY_STATE_CHANGE_RESULT_NETWORK_NO_LONGER_EXISTS = 11,
+    PARTY_STATE_CHANGE_RESULT_NETWORK_NOT_JOINABLE = 12,
+    PARTY_STATE_CHANGE_RESULT_VERSION_MISMATCH = 13,
+    PARTY_STATE_CHANGE_RESULT_LEAVE_NETWORK_CALLED = 14,
+    PARTY_STATE_CHANGE_RESULT_FAILED_TO_BIND_TO_LOCAL_UDP_SOCKET = 15,
+}
+
+[global, bind = typed_gml]
+enum PartyLocalUserRemovedReason : int32 {
+    AUTHENTICATION_FAILED = 0,
+    REMOVE_LOCAL_USER = 1,
+    DESTROY_LOCAL_USER = 2,
+    DESTROY_NETWORK = 3,
+}
+
+[global, bind = typed_gml]
+enum PartyDestroyedReason : int32 {
+    REQUESTED = 0,
+    DISCONNECTED = 1,
+    KICKED = 2,
+    DEVICE_LOST_AUTHENTICATION = 3,
+    CREATION_FAILED = 4,
+}
+
+[global, bind = typed_gml]
+enum PartyTextChatFilterLevel : int32 {
+    FAMILY_FRIENDLY = 0,
+    MEDIUM = 1,
+    MATURE = 2,
+}
+
+[global, bind = typed_gml]
+enum PartyOption : int32 {
+    LOCAL_UDP_SOCKET_BIND_ADDRESS = 0,
+    LOCAL_DEVICE_DIRECT_PEER_CONNECTIVITY_OPTIONS_MASK = 1,
+    TEXT_CHAT_FILTER_LEVEL = 2,
+}
+
+[global, bind = typed_gml]
+enum PartyThreadId : int32 {
+    AUDIO = 0,
+    NETWORKING = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyWorkMode : int32 {
+    AUTOMATIC = 0,
+    MANUAL = 1,
+}
+
+[global, bind = typed_gml]
+enum PartySendMessageOptions : int32 {
+    DEFAULT = 0x0000,
+    GUARANTEED_DELIVERY = 0x0001,
+    BEST_EFFORT_DELIVERY = 0x0000,
+    SEQUENTIAL_DELIVERY = 0x0002,
+    NONSEQUENTIAL_DELIVERY = 0x0000,
+    COPY_DATA_BUFFERS = 0x0000,
+    DONT_COPY_DATA_BUFFERS = 0x0004,
+    COALESCE_OPPORTUNISTICALLY = 0x0000,
+    ALWAYS_COALESCE_UNTIL_FLUSHED = 0x0008,
+    REQUIRE_TIMELY_ACKNOWLEDGEMENT = 0x0000,
+    ALLOW_LAZY_ACKNOWLEDGEMENT = 0x0010,
+}
+
+[global, bind = typed_gml]
+enum PartyMessageReceivedOptions : int32 {
+    NONE = 0x0000,
+    GUARANTEED_DELIVERY = 0x0001,
+    SEQUENTIAL_DELIVERY = 0x0002,
+    REQUIRED_FRAGMENTATION = 0x0004,
+}
+
+[global, bind = typed_gml]
+enum PartyCancelMessagesFilterExpression : int32 {
+    NONE = 0,
+    IDENTITY_AND_MASK_EQUALS_MATCH_VALUE = 1,
+    IDENTITY_AND_MASK_DOES_NOT_EQUAL_MATCH_VALUE = 2,
+}
+
+[global, bind = typed_gml]
+enum PartySynchronizeMessagesBetweenEndpointsOptions : int32 {
+    NONE = 0x0000,
+    SYNCHRONIZE_MESSAGES_WITH_SHARED_PROPERTIES = 0x0001,
+}
+
+[global, bind = typed_gml]
+enum PartyNetworkStatistic : int32 {
+    AVERAGE_RELAY_SERVER_ROUND_TRIP_LATENCY_IN_MILLISECONDS = 0,
+    SENT_PROTOCOL_PACKETS = 1,
+    SENT_PROTOCOL_BYTES = 2,
+    RETRIED_PROTOCOL_PACKETS = 3,
+    RETRIED_PROTOCOL_BYTES = 4,
+    DROPPED_PROTOCOL_PACKETS = 5,
+    RECEIVED_PROTOCOL_PACKETS = 6,
+    RECEIVED_PROTOCOL_BYTES = 7,
+    CURRENTLY_QUEUED_SEND_MESSAGES = 8,
+    CURRENTLY_QUEUED_SEND_MESSAGE_BYTES = 9,
+    CURRENTLY_ACTIVE_SEND_MESSAGES = 10,
+    CURRENTLY_ACTIVE_SEND_MESSAGE_BYTES = 11,
+    TIMED_OUT_SEND_MESSAGES = 12,
+    TIMED_OUT_SEND_MESSAGE_BYTES = 13,
+    CANCELED_SEND_MESSAGES = 14,
+    CANCELED_SEND_MESSAGE_BYTES = 15,
+}
+
+[global, bind = typed_gml]
+enum PartyEndpointStatistic : int32 {
+    CURRENTLY_QUEUED_SEND_MESSAGES = 0,
+    CURRENTLY_QUEUED_SEND_MESSAGE_BYTES = 1,
+    CURRENTLY_ACTIVE_SEND_MESSAGES = 2,
+    CURRENTLY_ACTIVE_SEND_MESSAGE_BYTES = 3,
+    TIMED_OUT_SEND_MESSAGES = 4,
+    TIMED_OUT_SEND_MESSAGE_BYTES = 5,
+    CANCELED_SEND_MESSAGES = 6,
+    CANCELED_SEND_MESSAGE_BYTES = 7,
+    AVERAGE_DEVICE_ROUND_TRIP_LATENCY_IN_MILLISECONDS = 8,
+}
+
+[global, bind = typed_gml]
+enum PartyInvitationRevocability : int32 {
+    CREATOR = 0,
+    ANYONE = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyChatPermissionOptions : int32 {
+    NONE = 0x0000,
+    SEND_MICROPHONE_AUDIO = 0x0001,
+    SEND_TEXT_TO_SPEECH_AUDIO = 0x0002,
+    SEND_AUDIO = 0x0003,
+    RECEIVE_MICROPHONE_AUDIO = 0x0004,
+    RECEIVE_TEXT_TO_SPEECH_AUDIO = 0x0008,
+    RECEIVE_AUDIO = 0x000c,
+    RECEIVE_TEXT = 0x0010,
+}
+
+[global, bind = typed_gml]
+enum PartyAudioDeviceSelectionType : int32 {
+    NONE = 0,
+    SYSTEM_DEFAULT = 1,
+    PLATFORM_USER_DEFAULT = 2,
+    MANUAL = 3,
+}
+
+[global, bind = typed_gml]
+enum PartyAudioInputState : int32 {
+    NO_INPUT = 0,
+    INITIALIZED = 1,
+    NOT_FOUND = 2,
+    USER_CONSENT_DENIED = 3,
+    UNSUPPORTED_FORMAT = 4,
+    ALREADY_IN_USE = 5,
+    UNKNOWN_ERROR = 6,
+}
+
+[global, bind = typed_gml]
+enum PartyAudioOutputState : int32 {
+    NO_OUTPUT = 0,
+    INITIALIZED = 1,
+    NOT_FOUND = 2,
+    UNSUPPORTED_FORMAT = 3,
+    ALREADY_IN_USE = 4,
+    UNKNOWN_ERROR = 5,
+}
+
+[global, bind = typed_gml]
+enum PartyLocalChatControlChatIndicator : int32 {
+    SILENT = 0,
+    TALKING = 1,
+    AUDIO_INPUT_MUTED = 2,
+    NO_AUDIO_INPUT = 3,
+}
+
+[global, bind = typed_gml]
+enum PartyChatControlChatIndicator : int32 {
+    SILENT = 0,
+    TALKING = 1,
+    INCOMING_VOICE_DISABLED = 2,
+    INCOMING_COMMUNICATIONS_MUTED = 3,
+    NO_REMOTE_INPUT = 4,
+    REMOTE_AUDIO_INPUT_MUTED = 5,
+}
+
+[global, bind = typed_gml]
+enum PartyGender : int32 {
+    NEUTRAL = 0,
+    FEMALE = 1,
+    MALE = 2,
+}
+
+[global, bind = typed_gml]
+enum PartyAudioSourceType : int32 {
+    MICROPHONE = 0,
+    TEXT_TO_SPEECH = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyVoiceChatTranscriptionPhraseType : int32 {
+    HYPOTHESIS = 0,
+    FINAL = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyVoiceChatTranscriptionOptions : int32 {
+    NONE = 0x0000,
+    TRANSCRIBE_SELF = 0x0001,
+    TRANSCRIBE_OTHER_CHAT_CONTROLS_WITH_MATCHING_LANGUAGES = 0x0002,
+    TRANSCRIBE_OTHER_CHAT_CONTROLS_WITH_NON_MATCHING_LANGUAGES = 0x0004,
+    DISABLE_HYPOTHESIS_PHRASES = 0x0008,
+    TRANSLATE_TO_LOCAL_LANGUAGE = 0x0010,
+    DISABLE_PROFANITY_MASKING = 0x0020,
+    TRANSCRIBE_SELF_REGARDLESS_OF_NETWORK_STATE = 0x0040,
+}
+
+[global, bind = typed_gml]
+enum PartyTextChatOptions : int32 {
+    NONE = 0x0000,
+    TRANSLATE_TO_LOCAL_LANGUAGE = 0x0001,
+    FILTER_OFFENSIVE_TEXT = 0x0002,
+}
+
+[global, bind = typed_gml]
+enum PartyTranslationReceivedOptions : int32 {
+    NONE = 0x0000,
+    TRUNCATED = 0x0001,
+}
+
+[global, bind = typed_gml]
+enum PartySynthesizeTextToSpeechType : int32 {
+    NARRATION = 0,
+    VOICE_CHAT = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyAudioSampleType : int32 {
+    INTEGER = 0,
+    FLOAT = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyLocalUdpSocketBindAddressOptions : int32 {
+    NONE = 0x0000,
+    EXCLUDE_GAME_CORE_PREFERRED_UDP_MULTIPLAYER_PORT = 0x0001,
+}
+
+[global, bind = typed_gml]
+enum PartyDirectPeerConnectivityOptions : int32 {
+    NONE = 0x0000,
+    SAME_PLATFORM_TYPE = 0x0001,
+    DIFFERENT_PLATFORM_TYPE = 0x0002,
+    ANY_PLATFORM_TYPE = 0x0003,
+    SAME_ENTITY_LOGIN_PROVIDER = 0x0004,
+    DIFFERENT_ENTITY_LOGIN_PROVIDER = 0x0008,
+    ANY_ENTITY_LOGIN_PROVIDER = 0x000c,
+}
+
+[global, bind = typed_gml]
+enum PartyDeviceConnectionType : int32 {
+    RELAY_SERVER = 0,
+    DIRECT_PEER_CONNECTION = 1,
+}
+
+[global, bind = typed_gml]
+enum PartyChatTextReceivedOptions : int32 {
+    NONE = 0x0000,
+    FILTERED_OFFENSIVE_TERMS = 0x0001,
+    FILTERED_ENTIRE_MESSAGE = 0x0002,
+    FILTERED_DUE_TO_ERROR = 0x0004,
+}
+
+[global, bind = typed_gml]
+enum PartyVoiceAudioOptions : int32 {
+    NONE = 0x0,
+    NOISE_SUPPRESSION = 0x1,
+}
+
+// Errors the extension reports itself (playfab_party_last_error). Positive values are PlayFab Party SDK errors
+// (PartyError); playfab_party_get_error_message gives the text of both.
+[global, bind = typed_gml]
+enum PartyExtensionError : int32 {
+    NONE = 0,
+    NOT_INITIALIZED = -1,
+    NO_LOCAL_USER = -2,
+    NO_CHAT_CONTROL = -3,
+    NO_NETWORK = -4,
+    NO_ENDPOINT = -5,
+    NOT_FOUND = -6,
+    INVALID_ARGUMENT = -7,
+}

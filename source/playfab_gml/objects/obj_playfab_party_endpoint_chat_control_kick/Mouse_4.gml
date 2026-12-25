@@ -1,0 +1,6 @@
+
+playfab_party_network_kick_user(entity_id)
+show_debug_message(playfab_party_last_error())
+
+playfab_party_network_kick_device(entity_id)
+show_debug_message(playfab_party_last_error())

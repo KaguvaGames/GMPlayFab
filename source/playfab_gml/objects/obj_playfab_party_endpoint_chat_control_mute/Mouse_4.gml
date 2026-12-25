@@ -1,0 +1,5 @@
+
+var current_value = playfab_party_local_chat_control_get_incoming_audio_muted(entity_id)
+playfab_party_local_chat_control_set_incoming_audio_muted(entity_id,!current_value)
+
+locked = playfab_party_local_chat_control_get_incoming_audio_muted(entity_id)

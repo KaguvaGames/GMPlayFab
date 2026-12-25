@@ -1,0 +1,23 @@
+
+source/playfab_gml/extensions/PlayFab/iOSSourceFromMac/PlayFabParty.framework.zip
+source/playfab_gml/extensions/PlayFab/iOSSource/libplayfabxplatcppsdk.a
+source/playfab_gml/extensions/PlayFab/iOSSource/libplayfabxplatcppsdk.a
+source/playfab_gml/extensions/PlayFab/iOSSource/libplayfabxplatcppsdk.a
+
+# Developer secrets: never in the repo or a build (servers read the env var PLAYFAB_SERVER_SECRET_KEY)
+playfab_server_secret_key.txt
+*.secret
+
+# Firebase / Google config of a real project: keep outside the repository
+google-services.json
+GoogleService-Info.plist
+# PlayFab test title for the autotest scripts
+tools/test/title_id.txt
+
+# Microsoft's PlayFab Party SDK: downloaded by tools/fetch_party_sdk.py, never committed
+source/playfab_sdk/
+tools/.party_sdk_cache/
+source/playfab_gml/extensions/GMPlayFabParty/PartyWin.dll
+source/playfab_gml/extensions/GMPlayFabParty/PlayFabPartyMac
+source/playfab_gml/extensions/GMPlayFabParty/AndroidSource/libs/*/libparty.so
+source/playfab_gml/extensions/GMPlayFabParty/AndroidSource/libs-aar/

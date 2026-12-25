@@ -1,0 +1,4 @@
+
+demo_show(PlayerProfile)
+show_debug_message(PlayerProfile)
+show_debug_message(playfab_get_login_data_entity_token())

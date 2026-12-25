@@ -1,0 +1,132 @@
+package com.gamemaker.ExtensionCore.ExtBridge;
+import java.lang.String;
+import java.nio.ByteBuffer;
+import ${YYAndroidPackageName}.GMExtUtils;
+
+public final class GMPlayFabPartyBridge {
+    static {
+        // this is the extension lib name
+        System.loadLibrary("GMPlayFabParty");
+        nativeRegister();
+    }
+    // this registers the native functions on the C++ layer
+    private static native void nativeRegister();
+
+    public static String __EXT_JAVA__GetExtensionOption(String extName, String optName)
+    {
+        return GMExtUtils.GetExtensionOption(extName, optName);
+    }
+
+    public static native double __EXT_JNI__GMPlayFabParty_invocation_handler(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__GMPlayFabParty_queue_buffer(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_last_error();
+    public static native String __EXT_JNI__playfab_party_get_error_message(double error);
+    public static native double __EXT_JNI__playfab_party_initialize(String title_id);
+    public static native double __EXT_JNI__playfab_party_cleanup();
+    public static native double __EXT_JNI__playfab_party_get_regions(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_create_local_user(String entity_id, String entity_token);
+    public static native String __EXT_JNI__playfab_party_local_user_get_entity_id();
+    public static native double __EXT_JNI__playfab_party_local_user_update_entity_token(String entity_token);
+    public static native double __EXT_JNI__playfab_party_create_local_chat_control(String language_code);
+    public static native double __EXT_JNI__playfab_party_destroy_local_chat_control();
+    public static native String __EXT_JNI__playfab_party_local_chat_control_get_entity_id();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_synthesize_text_to_speech(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_audio_input(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_audio_output(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_populate_available_text_to_speech_profiles();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_text_chat_options(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_voice_audio_options(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_language(String language_code);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_audio_encoder_bitrate(double bitrate);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_incoming_audio_muted(String chat_control_entity_id, double muted);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_incoming_audio_muted(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_incoming_text_muted(String chat_control_entity_id, double muted);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_incoming_text_muted(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_permissions(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_permissions(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_audio_input_muted(double muted);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_input_muted();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_text_to_speech_profile(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_transcription_options(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_send_text(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_configure_audio_manipulation_voice_stream(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_configure_audio_manipulation_capture_stream(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_configure_audio_manipulation_render_stream(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_manipulation_voice_stream();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_manipulation_capture_stream();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_manipulation_render_stream();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_input(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_output(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_set_audio_render_volume(String chat_control_entity_id, double volume);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_render_volume(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_available_text_to_speech_profiles_count();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_available_text_to_speech_profiles(double index, ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native String __EXT_JNI__playfab_party_local_chat_control_get_language();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_local_chat_indicator();
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_chat_indicator(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_local_chat_control_get_audio_encoder_bitrate();
+    public static native double __EXT_JNI__playfab_party_create_new_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_connect_to_network(String serialized_network_descriptor);
+    public static native double __EXT_JNI__playfab_party_network_remove_local_user();
+    public static native double __EXT_JNI__playfab_party_network_create_invitation(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_network_revoke_invitation();
+    public static native double __EXT_JNI__playfab_party_network_get_invitations(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_network_destroy_endpoint();
+    public static native double __EXT_JNI__playfab_party_network_leave_network();
+    public static native double __EXT_JNI__playfab_party_network_get_endpoints(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native String __EXT_JNI__playfab_party_network_get_network_descriptor();
+    public static native double __EXT_JNI__playfab_party_network_get_network_configuration(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_network_kick_device(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_network_kick_user(String entity_id);
+    public static native double __EXT_JNI__playfab_party_network_disconnect_chat_control();
+    public static native double __EXT_JNI__playfab_party_network_get_chat_controls(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_network_get_network_statistics(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_network_get_device_connection_type(String chat_control_entity_id);
+    public static native double __EXT_JNI__playfab_party_network_authenticate_local_user(String invitation_identifier);
+    public static native double __EXT_JNI__playfab_party_network_connect_chat_control();
+    public static native double __EXT_JNI__playfab_party_network_create_endpoint();
+    public static native double __EXT_JNI__playfab_party_endpoint_send_message(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_endpoint_send_message_ext(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_endpoint_flush_messages(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_endpoint_get_endpoint_statistics(ByteBuffer __arg_buffer, double __arg_buffer_length, ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_info_message(ByteBuffer __ret_buffer, double __ret_buffer_length);
+    public static native double __EXT_JNI__playfab_party_read_message(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_read_message_done();
+    public static native double __EXT_JNI__playfab_party_read_messages_clear();
+    public static native double __EXT_JNI__playfab_party_processing_state_changes();
+    public static native double __EXT_JNI__playfab_party_set_callback_regions_changed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_destroy_local_user_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_create_new_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_connect_to_network_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_create_endpoint_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_endpoint_created(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_endpoint_destroyed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_chat_text_received(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_authenticate_local_user_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_local_user_removed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_leave_network_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_network_destroyed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_network_configuration_made_available(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_remote_device_created(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_remote_device_joined_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_remote_device_destroyed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_remote_device_left_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_chat_control_joined_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_chat_control_left_network(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_chat_control_destroyed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_chat_control_created(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_connect_chat_control_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_create_chat_control_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_local_chat_audio_input_changed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_set_chat_audio_input_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_set_chat_audio_output_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_local_chat_audio_output_changed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_voice_chat_transcription_received(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_set_transcription_options_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_synthesize_text_to_speech_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_set_text_to_speech_profile_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_set_language_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_invitation_created(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_populate_available_text_to_speech_profiles_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_unknown_state_change(ByteBuffer __arg_buffer, double __arg_buffer_length);
+}

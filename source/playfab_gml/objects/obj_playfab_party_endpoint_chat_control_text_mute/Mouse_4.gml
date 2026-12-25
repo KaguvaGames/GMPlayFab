@@ -1,0 +1,5 @@
+
+var current_val = playfab_party_local_chat_control_get_incoming_text_muted(entity_id)
+playfab_party_local_chat_control_set_incoming_text_muted(entity_id,!current_val)
+
+locked = playfab_party_local_chat_control_get_incoming_text_muted(entity_id)

@@ -1,0 +1,4505 @@
+{
+ "aliases": [
+  {
+   "name": "playfab_game_server_identity_authenticate_game_server_with_custom_id",
+   "url": "/GameServerIdentity/AuthenticateGameServerWithCustomId",
+   "params": []
+  },
+  {
+   "name": "playfab_game_server_identity_delete",
+   "url": "/GameServerIdentity/Delete",
+   "params": []
+  },
+  {
+   "name": "playfab_authentication_validate_entity_token",
+   "url": "/Authentication/ValidateEntityToken",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_authenticate_session_ticket",
+   "url": "/Server/AuthenticateSessionTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_android_device_id",
+   "url": "/Server/LoginWithAndroidDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_battle_net",
+   "url": "/Server/LoginWithBattleNet",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_custom_id",
+   "url": "/Server/LoginWithCustomID",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_ios_device_id",
+   "url": "/Server/LoginWithIOSDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_psn",
+   "url": "/Server/LoginWithPSN",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_server_custom_id",
+   "url": "/Server/LoginWithCustomID",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_steam_id",
+   "url": "/Server/LoginWithSteamId",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_xbox",
+   "url": "/Server/LoginWithXbox",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_login_with_xbox_id",
+   "url": "/Server/LoginWithXboxId",
+   "params": []
+  },
+  {
+   "name": "playfab_server_auth_set_player_secret",
+   "url": "/Server/SetPlayerSecret",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_add_generic_id",
+   "url": "/Client/AddGenericID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_add_or_update_contact_email",
+   "url": "/Client/AddOrUpdateContactEmail",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_add_username_password",
+   "url": "/Client/AddUsernamePassword",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_account_info",
+   "url": "/Client/GetAccountInfo",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_facebook_ids",
+   "url": "/Client/GetPlayFabIDsFromFacebookIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_facebook_instant_games_ids",
+   "url": "/Client/GetPlayFabIDsFromFacebookInstantGamesIds",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_game_center_ids",
+   "url": "/Client/GetPlayFabIDsFromGameCenterIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_generic_ids",
+   "url": "/Client/GetPlayFabIDsFromGenericIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_google_ids",
+   "url": "/Client/GetPlayFabIDsFromGoogleIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_google_playgames_player_ids",
+   "url": "/Client/GetPlayFabIDsFromGooglePlayGamesPlayerIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_kongregate_ids",
+   "url": "/Client/GetPlayFabIDsFromKongregateIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_nintendo_service_account_ids",
+   "url": "/Client/GetPlayFabIDsFromNintendoServiceAccountIds",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_nintendo_switch_device_ids",
+   "url": "/Client/GetPlayFabIDsFromNintendoSwitchDeviceIds",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_psn_account_ids",
+   "url": "/Client/GetPlayFabIDsFromPSNAccountIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_psn_online_ids",
+   "url": "/Client/GetPlayFabIDsFromPSNOnlineIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_steam_ids",
+   "url": "/Client/GetPlayFabIDsFromSteamIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_twitch_ids",
+   "url": "/Client/GetPlayFabIDsFromTwitchIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_playfab_ids_from_xbox_live_ids",
+   "url": "/Client/GetPlayFabIDsFromXboxLiveIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_player_combined_info",
+   "url": "/Client/GetPlayerCombinedInfo",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_get_player_profile",
+   "url": "/Client/GetPlayerProfile",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_android_device_id",
+   "url": "/Client/LinkAndroidDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_apple",
+   "url": "/Client/LinkApple",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_custom_id",
+   "url": "/Client/LinkCustomID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_facebook_account",
+   "url": "/Client/LinkFacebookAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_facebook_instant_games_id",
+   "url": "/Client/LinkFacebookInstantGamesId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_game_center_account",
+   "url": "/Client/LinkGameCenterAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_google_account",
+   "url": "/Client/LinkGoogleAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_google_play_games_services_account",
+   "url": "/Client/LinkGooglePlayGamesServicesAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_ios_device_id",
+   "url": "/Client/LinkIOSDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_kongregate",
+   "url": "/Client/LinkKongregate",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_nintendo_service_account",
+   "url": "/Client/LinkNintendoServiceAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_nintendo_switch_device_id",
+   "url": "/Client/LinkNintendoSwitchDeviceId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_openid_connect",
+   "url": "/Client/LinkOpenIdConnect",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_psn_account",
+   "url": "/Client/LinkPSNAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_steam_account",
+   "url": "/Client/LinkSteamAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_twitch",
+   "url": "/Client/LinkTwitch",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_link_xbox_account",
+   "url": "/Client/LinkXboxAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_remove_contact_email",
+   "url": "/Client/RemoveContactEmail",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_remove_generic_id",
+   "url": "/Client/RemoveGenericID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_report_player",
+   "url": "/Client/ReportPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_send_account_recovery_email",
+   "url": "/Client/SendAccountRecoveryEmail",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_android_device_id",
+   "url": "/Client/UnlinkAndroidDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_apple",
+   "url": "/Client/UnlinkApple",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_custom_id",
+   "url": "/Client/UnlinkCustomID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_facebook_account",
+   "url": "/Client/UnlinkFacebookAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_facebook_instant_games_id",
+   "url": "/Client/UnlinkFacebookInstantGamesId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_game_center_account",
+   "url": "/Client/UnlinkGameCenterAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_google_account",
+   "url": "/Client/UnlinkGoogleAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_google_playgames_services_account",
+   "url": "/Client/UnlinkGooglePlayGamesServicesAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_ios_device_id",
+   "url": "/Client/UnlinkIOSDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_kongregate",
+   "url": "/Client/UnlinkKongregate",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_nintendo_service_account",
+   "url": "/Client/UnlinkNintendoServiceAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_nintendo_service_device_id",
+   "url": "/Client/UnlinkNintendoSwitchDeviceId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_openid_connect",
+   "url": "/Client/UnlinkOpenIdConnect",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_psn_account",
+   "url": "/Client/UnlinkPSNAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_steam_account",
+   "url": "/Client/UnlinkSteamAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_twitch",
+   "url": "/Client/UnlinkTwitch",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_unlink_xbox_account",
+   "url": "/Client/UnlinkXboxAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_update_avatar_url",
+   "url": "/Client/UpdateAvatarUrl",
+   "params": []
+  },
+  {
+   "name": "playfab_client_account_management_title_display_name",
+   "url": "/Client/UpdateUserTitleDisplayName",
+   "params": []
+  },
+  {
+   "name": "playfab_client_adversting_get_ad_placements",
+   "url": "/Client/GetAdPlacements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_adversting_report_ad_activity",
+   "url": "/Client/ReportAdActivity",
+   "params": []
+  },
+  {
+   "name": "playfab_client_adversting_reward_ad_activity",
+   "url": "/Client/RewardAdActivity",
+   "params": []
+  },
+  {
+   "name": "playfab_client_analytics_report_device_info",
+   "url": "/Client/ReportDeviceInfo",
+   "params": [
+    "Info"
+   ]
+  },
+  {
+   "name": "playfab_client_analytics_write_character_event",
+   "url": "/Client/WriteCharacterEvent",
+   "params": []
+  },
+  {
+   "name": "playfab_client_analytics_write_player_event",
+   "url": "/Client/WritePlayerEvent",
+   "params": []
+  },
+  {
+   "name": "playfab_client_analytics_write_title_event",
+   "url": "/Client/WriteTitleEvent",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_get_photon_authentication_token",
+   "url": "/Client/GetPhotonAuthenticationToken",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_get_title_public_key",
+   "url": "/Client/GetTitlePublicKey",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_android_device_id",
+   "url": "/Client/LoginWithAndroidDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_apple",
+   "url": "/Client/LoginWithApple",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_custom_id",
+   "url": "/Client/LoginWithCustomID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_email_address",
+   "url": "/Client/LoginWithEmailAddress",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_facebook",
+   "url": "/Client/LoginWithFacebook",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_facebook_instant_games_id",
+   "url": "/Client/LoginWithFacebookInstantGamesId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_game_center",
+   "url": "/Client/LoginWithGameCenter",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_google_account",
+   "url": "/Client/LoginWithGoogleAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_google_play_games_services",
+   "url": "/Client/LoginWithGooglePlayGamesServices",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_ios_device_id",
+   "url": "/Client/LoginWithIOSDeviceID",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_kongregate",
+   "url": "/Client/LoginWithKongregate",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_nintendo_service_account",
+   "url": "/Client/LoginWithNintendoServiceAccount",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_nintendo_switch_device_id",
+   "url": "/Client/LoginWithNintendoSwitchDeviceId",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_openid_connect",
+   "url": "/Client/LoginWithOpenIdConnect",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_psn",
+   "url": "/Client/LoginWithPSN",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_playfab",
+   "url": "/Client/LoginWithPlayFab",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_steam",
+   "url": "/Client/LoginWithSteam",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_twitch",
+   "url": "/Client/LoginWithTwitch",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_login_with_xbox",
+   "url": "/Client/LoginWithXbox",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_register_playfab_user",
+   "url": "/Client/RegisterPlayFabUser",
+   "params": []
+  },
+  {
+   "name": "playfab_client_auth_set_player_secret",
+   "url": "/Client/SetPlayerSecret",
+   "params": []
+  },
+  {
+   "name": "playfab_client_character_data_get",
+   "url": "/Client/GetCharacterData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_character_data_get_read_only_data",
+   "url": "/Client/GetCharacterReadOnlyData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_character_data_update",
+   "url": "/Client/UpdateCharacterData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_get_character_leaderboard",
+   "url": "/Client/GetCharacterLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_get_character_statistics",
+   "url": "/Client/GetCharacterStatistics",
+   "params": [
+    "CharacterId"
+   ]
+  },
+  {
+   "name": "playfab_client_characters_get_leaderboard_around_character",
+   "url": "/Client/GetLeaderboardAroundCharacter",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_get_leaderboard_for_user_characters",
+   "url": "/Client/GetLeaderboardForUserCharacters",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_grant_character_to_user",
+   "url": "/Client/GrantCharacterToUser",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_update_character_statistics",
+   "url": "/Client/UpdateCharacterStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_content_get_download_url",
+   "url": "/Client/GetContentDownloadUrl",
+   "params": []
+  },
+  {
+   "name": "playfab_client_friends_add",
+   "url": "/Client/AddFriend",
+   "params": []
+  },
+  {
+   "name": "playfab_client_friends_remove",
+   "url": "/Client/RemoveFriend",
+   "params": [
+    "FriendPlayFabId",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "playfab_client_friends_set_tags",
+   "url": "/Client/SetFriendTags",
+   "params": [
+    "FriendPlayFabId",
+    "PlayFabId",
+    "tags"
+   ]
+  },
+  {
+   "name": "playfab_client_platform_specific_android_device_push_notification_registration",
+   "url": "/Client/AndroidDevicePushNotificationRegistration",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_consume_microsoft_store_entitlements",
+   "url": "/Client/ConsumeMicrosoftStoreEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_consume_ps5_entitlements",
+   "url": "/Client/ConsumePS5Entitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_consume_psn_entitlements",
+   "url": "/Client/ConsumePSNEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_consume_xbox_entitlements",
+   "url": "/Client/ConsumeXboxEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_refresh_psn_auth_token",
+   "url": "/Client/RefreshPSNAuthToken",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_register_for_ios_push_notification",
+   "url": "/Client/RegisterForIOSPushNotification",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_restore_ios_purchases",
+   "url": "/Client/RestoreIOSPurchases",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_validate_amazon_iap_receipt",
+   "url": "/Client/ValidateAmazonIAPReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_google_play_purchase",
+   "url": "/Client/ValidateGooglePlayPurchase",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_validate_ios_receipt",
+   "url": "/Client/ValidateIOSReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_platform_specific_validate_windows_store_receipt",
+   "url": "/Client/ValidateWindowsStoreReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_play_stream_get_player_segments",
+   "url": "/Client/GetPlayerSegments",
+   "params": []
+  },
+  {
+   "name": "playfab_client_play_stream_get_player_tags",
+   "url": "/Client/GetPlayerTags",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_get_friend_leaderboard",
+   "url": "/Client/GetFriendLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_get_friend_leaderboard_around_player",
+   "url": "/Client/GetFriendLeaderboardAroundPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_get_leaderboard",
+   "url": "/Client/GetLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_get_leaderboard_around_player",
+   "url": "/Client/GetLeaderboardAroundPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_get_player_statistic_versions",
+   "url": "/Client/GetPlayerStatisticVersions",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_get_player_statistics",
+   "url": "/Client/GetPlayerStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_management_update_player_statistics",
+   "url": "/Client/UpdatePlayerStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_execute_cloud_script",
+   "url": "/CloudScript/ExecuteFunction",
+   "params": []
+  },
+  {
+   "name": "playfab_client_shared_group_data_add_group_members",
+   "url": "/Client/AddSharedGroupMembers",
+   "params": [
+    "SharedGroupId",
+    "PlayFabIds"
+   ]
+  },
+  {
+   "name": "playfab_client_shared_group_data_get_data",
+   "url": "/Client/GetSharedGroupData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_shared_group_data_remove_members",
+   "url": "/Client/RemoveSharedGroupMembers",
+   "params": [
+    "SharedGroupId",
+    "PlayFabIds"
+   ]
+  },
+  {
+   "name": "playfab_client_shared_group_data_update_data",
+   "url": "/Client/UpdateSharedGroupData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_title_wide_data_management_get_publisher_data",
+   "url": "/Client/GetPublisherData",
+   "params": [
+    "Keys"
+   ]
+  },
+  {
+   "name": "playfab_client_title_wide_data_management_get_time",
+   "url": "/Client/GetTime",
+   "params": []
+  },
+  {
+   "name": "playfab_client_trading_accept",
+   "url": "/Client/AcceptTrade",
+   "params": []
+  },
+  {
+   "name": "playfab_client_trading_cancel",
+   "url": "/Client/CancelTrade",
+   "params": [
+    "TradeId"
+   ]
+  },
+  {
+   "name": "playfab_client_trading_get_trade_status",
+   "url": "/Client/GetTradeStatus",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_create_lobby",
+   "url": "/Lobby/CreateLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_delete_lobby",
+   "url": "/Lobby/DeleteLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_get_lobby",
+   "url": "/Lobby/GetLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_invite_to_lobby",
+   "url": "/Lobby/InviteToLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_join_arranged_lobby",
+   "url": "/Lobby/JoinArrangedLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_join_lobby_as_server",
+   "url": "/Lobby/JoinLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_leave_lobby_as_server",
+   "url": "/Lobby/LeaveLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_remove_member",
+   "url": "/Lobby/RemoveMember",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_subscribe_to_lobby_resource",
+   "url": "/Lobby/SubscribeToLobbyResource",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_unsubscribe_from_lobby_resource",
+   "url": "/Lobby/UnsubscribeFromLobbyResource",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_update_lobby_as_server",
+   "url": "/Lobby/UpdateLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_cancel_all_matchmaking_tickets_for_player",
+   "url": "/Match/CancelAllMatchmakingTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_cancel_all_server_backfill_tickets_for_player",
+   "url": "/Match/CancelAllServerBackfillTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_cancel_matchmaking_ticket",
+   "url": "/Match/CancelMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_cancel_server_backfill_ticket",
+   "url": "/Match/CancelServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_create_matchmaking_ticket",
+   "url": "/Match/CreateMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_create_server_backfill_ticket",
+   "url": "/Match/CreateServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_create_server_matchmaking_ticket",
+   "url": "/Match/CreateServerMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_get_match",
+   "url": "/Match/GetMatch",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_get_matchmaking_ticket",
+   "url": "/Match/GetMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_get_queue_statistics",
+   "url": "/Match/GetQueueStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_get_server_backfill_ticket",
+   "url": "/Match/GetServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_join_matchmaking_ticket",
+   "url": "/Match/JoinMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_list_matchmaking_tickets_for_player",
+   "url": "/Match/ListMatchmakingTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_list_server_backfill_tickets_for_player",
+   "url": "/Match/ListServerBackfillTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_subscribe_to_matchmaking_resource",
+   "url": "/Match/SubscribeToMatchmakingResource",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_matchmaking_unsubscribe_from_matchmaking_resource",
+   "url": "/Match/UnsubscribeFromMatchmakingResource",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_account_management_get_profiles",
+   "url": "/Profile/GetProfiles",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_account_management_get_title_players_from_master_player_account_ids",
+   "url": "/Profile/GetTitlePlayersFromMasterPlayerAccountIds",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_account_management_get_title_players_from_xbox_live_ids",
+   "url": "/Profile/GetTitlePlayersFromXboxLiveIDs",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_account_management_set_profile_policy",
+   "url": "/Profile/SetProfilePolicy",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_build_alias",
+   "url": "/MultiplayerServer/CreateBuildAlias",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_build_with_custom_container",
+   "url": "/MultiplayerServer/CreateBuildWithCustomContainer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_build_with_managed_container",
+   "url": "/MultiplayerServer/CreateBuildWithManagedContainer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_build_with_process_based_server",
+   "url": "/MultiplayerServer/CreateBuildWithProcessBasedServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_remote_user",
+   "url": "/MultiplayerServer/CreateRemoteUser",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_create_title_multiplayer_servers_quota_change",
+   "url": "/MultiplayerServer/CreateTitleMultiplayerServersQuotaChange",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_asset",
+   "url": "/MultiplayerServer/DeleteAsset",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_build",
+   "url": "/MultiplayerServer/DeleteBuild",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_build_alias",
+   "url": "/MultiplayerServer/DeleteBuildAlias",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_build_region",
+   "url": "/MultiplayerServer/DeleteBuildRegion",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_certificate",
+   "url": "/MultiplayerServer/DeleteCertificate",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_container_image_repository",
+   "url": "/MultiplayerServer/DeleteContainerImageRepository",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_remote_user",
+   "url": "/MultiplayerServer/DeleteRemoteUser",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_delete_secret",
+   "url": "/MultiplayerServer/DeleteSecret",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_enable_multiplayer_servers_for_title",
+   "url": "/MultiplayerServer/EnableMultiplayerServersForTitle",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_asset_download_url",
+   "url": "/MultiplayerServer/GetAssetDownloadUrl",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_asset_upload_url",
+   "url": "/MultiplayerServer/GetAssetUploadUrl",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_build",
+   "url": "/MultiplayerServer/GetBuild",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_build_alias",
+   "url": "/MultiplayerServer/GetBuildAlias",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_container_registry_credentials",
+   "url": "/MultiplayerServer/GetContainerRegistryCredentials",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_multiplayer_server_details",
+   "url": "/MultiplayerServer/GetMultiplayerServerDetails",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_multiplayer_server_logs",
+   "url": "/MultiplayerServer/GetMultiplayerServerLogs",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_multiplayer_session_logs_by_session_id",
+   "url": "/MultiplayerServer/GetMultiplayerSessionLogsBySessionId",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_remote_login_endpoint",
+   "url": "/MultiplayerServer/GetRemoteLoginEndpoint",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_title_enabled_for_multiplayer_servers_status",
+   "url": "/MultiplayerServer/GetTitleEnabledForMultiplayerServersStatus",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_title_multiplayer_servers_quota_change",
+   "url": "/MultiplayerServer/GetTitleMultiplayerServersQuotaChange",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_get_title_multiplayer_servers_quotas",
+   "url": "/MultiplayerServer/GetTitleMultiplayerServersQuotas",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_list_archived_multiplayer_servers",
+   "url": "/MultiplayerServer/ListArchivedMultiplayerServers",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_list_multiplayer_servers",
+   "url": "/MultiplayerServer/ListMultiplayerServers",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_list_virtual_machine_summaries",
+   "url": "/MultiplayerServer/ListVirtualMachineSummaries",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_request_multiplayer_server",
+   "url": "/MultiplayerServer/RequestMultiplayerServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_request_party_service",
+   "url": "/Party/RequestPartyService",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_shutdown_multiplayer_server",
+   "url": "/MultiplayerServer/ShutdownMultiplayerServer",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_update_build_alias",
+   "url": "/MultiplayerServer/UpdateBuildAlias",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_update_build_name",
+   "url": "/MultiplayerServer/UpdateBuildName",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_update_build_region",
+   "url": "/MultiplayerServer/UpdateBuildRegion",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_update_build_regions",
+   "url": "/MultiplayerServer/UpdateBuildRegions",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_upload_certificate",
+   "url": "/MultiplayerServer/UploadCertificate",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_server_upload_secret",
+   "url": "/MultiplayerServer/UploadSecret",
+   "params": []
+  },
+  {
+   "name": "playfab_match_create_matchmaking_ticket",
+   "url": "/Match/CreateMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_join_matchmaking_ticket",
+   "url": "/Match/JoinMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_get_matchmaking_ticket",
+   "url": "/Match/GetMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_cancel_matchmaking_ticket",
+   "url": "/Match/CancelMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_get_match",
+   "url": "/Match/GetMatch",
+   "params": []
+  },
+  {
+   "name": "playfab_match_get_queue_statistics",
+   "url": "/Match/GetQueueStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_match_create_server_matchmaking_ticket",
+   "url": "/Match/CreateServerMatchmakingTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_create_server_backfill_ticket",
+   "url": "/Match/CreateServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_cancel_server_backfill_ticket",
+   "url": "/Match/CancelServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_get_server_backfill_ticket",
+   "url": "/Match/GetServerBackfillTicket",
+   "params": []
+  },
+  {
+   "name": "playfab_match_list_matchmaking_tickets_for_player",
+   "url": "/Match/ListMatchmakingTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_match_cancel_all_matchmaking_tickets_for_player",
+   "url": "/Match/CancelAllMatchmakingTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_match_list_server_backfill_tickets_for_player",
+   "url": "/Match/ListServerBackfillTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_match_cancel_all_server_backfill_tickets_for_player",
+   "url": "/Match/CancelAllServerBackfillTicketsForPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_match_subscribe_to_matchmaking_resource",
+   "url": "/Match/SubscribeToMatchmakingResource",
+   "params": []
+  },
+  {
+   "name": "playfab_match_unsubscribe_from_matchmaking_resource",
+   "url": "/Match/UnsubscribeFromMatchmakingResource",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_create_lobby",
+   "url": "/Lobby/CreateLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_get_lobby",
+   "url": "/Lobby/GetLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_join_lobby",
+   "url": "/Lobby/JoinLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_join_arranged_lobby",
+   "url": "/Lobby/JoinArrangedLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_find_lobbies",
+   "url": "/Lobby/FindLobbies",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_find_friend_lobbies",
+   "url": "/Lobby/FindFriendLobbies",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_leave_lobby",
+   "url": "/Lobby/LeaveLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_update_lobby",
+   "url": "/Lobby/UpdateLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_delete_lobby",
+   "url": "/Lobby/DeleteLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_remove_member",
+   "url": "/Lobby/RemoveMember",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_invite_to_lobby",
+   "url": "/Lobby/InviteToLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_join_lobby_as_server",
+   "url": "/Lobby/JoinLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_leave_lobby_as_server",
+   "url": "/Lobby/LeaveLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_update_lobby_as_server",
+   "url": "/Lobby/UpdateLobbyAsServer",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_subscribe_to_lobby_resource",
+   "url": "/Lobby/SubscribeToLobbyResource",
+   "params": []
+  },
+  {
+   "name": "playfab_lobby_unsubscribe_from_lobby_resource",
+   "url": "/Lobby/UnsubscribeFromLobbyResource",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_user_data",
+   "url": "/Client/GetUserData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_update_user_data",
+   "url": "/Client/UpdateUserData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_user_read_only_data",
+   "url": "/Client/GetUserReadOnlyData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_user_publisher_data",
+   "url": "/Client/GetUserPublisherData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_user_publisher_read_only_data",
+   "url": "/Client/GetUserPublisherReadOnlyData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_update_user_publisher_data",
+   "url": "/Client/UpdateUserPublisherData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_player_statistics",
+   "url": "/Client/GetPlayerStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_update_player_statistics",
+   "url": "/Client/UpdatePlayerStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_player_statistic_versions",
+   "url": "/Client/GetPlayerStatisticVersions",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_leaderboard",
+   "url": "/Client/GetLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_leaderboard_around_player",
+   "url": "/Client/GetLeaderboardAroundPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_friend_leaderboard",
+   "url": "/Client/GetFriendLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_friend_leaderboard_around_player",
+   "url": "/Client/GetFriendLeaderboardAroundPlayer",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_player_custom_property",
+   "url": "/Client/GetPlayerCustomProperty",
+   "params": []
+  },
+  {
+   "name": "playfab_client_update_player_custom_properties",
+   "url": "/Client/UpdatePlayerCustomProperties",
+   "params": []
+  },
+  {
+   "name": "playfab_client_list_player_custom_properties",
+   "url": "/Client/ListPlayerCustomProperties",
+   "params": []
+  },
+  {
+   "name": "playfab_client_delete_player_custom_properties",
+   "url": "/Client/DeletePlayerCustomProperties",
+   "params": []
+  },
+  {
+   "name": "playfab_client_android_device_push_notification_registration",
+   "url": "/Client/AndroidDevicePushNotificationRegistration",
+   "params": []
+  },
+  {
+   "name": "playfab_client_register_for_i_o_s_push_notification",
+   "url": "/Client/RegisterForIOSPushNotification",
+   "params": []
+  },
+  {
+   "name": "playfab_client_consume_xbox_entitlements",
+   "url": "/Client/ConsumeXboxEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_consume_microsoft_store_entitlements",
+   "url": "/Client/ConsumeMicrosoftStoreEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_consume_p_s5_entitlements",
+   "url": "/Client/ConsumePS5Entitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_consume_p_s_n_entitlements",
+   "url": "/Client/ConsumePSNEntitlements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_refresh_p_s_n_auth_token",
+   "url": "/Client/RefreshPSNAuthToken",
+   "params": []
+  },
+  {
+   "name": "playfab_client_restore_i_o_s_purchases",
+   "url": "/Client/RestoreIOSPurchases",
+   "params": []
+  },
+  {
+   "name": "playfab_client_validate_i_o_s_receipt",
+   "url": "/Client/ValidateIOSReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_validate_google_play_purchase",
+   "url": "/Client/ValidateGooglePlayPurchase",
+   "params": []
+  },
+  {
+   "name": "playfab_client_validate_amazon_i_a_p_receipt",
+   "url": "/Client/ValidateAmazonIAPReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_validate_windows_store_receipt",
+   "url": "/Client/ValidateWindowsStoreReceipt",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_all_users_characters",
+   "url": "/Client/GetAllUsersCharacters",
+   "params": []
+  },
+  {
+   "name": "playfab_client_grant_character_to_user",
+   "url": "/Client/GrantCharacterToUser",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_character_statistics",
+   "url": "/Client/GetCharacterStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_update_character_statistics",
+   "url": "/Client/UpdateCharacterStatistics",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_character_leaderboard",
+   "url": "/Client/GetCharacterLeaderboard",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_leaderboard_around_character",
+   "url": "/Client/GetLeaderboardAroundCharacter",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_leaderboard_for_user_characters",
+   "url": "/Client/GetLeaderboardForUserCharacters",
+   "params": []
+  },
+  {
+   "name": "playfab_client_get_ad_placements",
+   "url": "/Client/GetAdPlacements",
+   "params": []
+  },
+  {
+   "name": "playfab_client_report_ad_activity",
+   "url": "/Client/ReportAdActivity",
+   "params": []
+  },
+  {
+   "name": "playfab_client_reward_ad_activity",
+   "url": "/Client/RewardAdActivity",
+   "params": []
+  },
+  {
+   "name": "playfab_client_attribute_install",
+   "url": "/Client/AttributeInstall",
+   "params": []
+  },
+  {
+   "name": "playfab_client_write_player_event",
+   "url": "/Client/WritePlayerEvent",
+   "params": []
+  },
+  {
+   "name": "playfab_client_report_device_info",
+   "url": "/Client/ReportDeviceInfo",
+   "params": []
+  },
+  {
+   "name": "playfab_server_write_player_event",
+   "url": "/Server/WritePlayerEvent",
+   "params": []
+  },
+  {
+   "name": "playfab_insights_get_details",
+   "url": "/Insights/GetDetails",
+   "params": []
+  },
+  {
+   "name": "playfab_insights_set_performance",
+   "url": "/Insights/SetPerformance",
+   "params": []
+  },
+  {
+   "name": "playfab_insights_get_limits",
+   "url": "/Insights/GetLimits",
+   "params": []
+  },
+  {
+   "name": "playfab_insights_set_storage_retention",
+   "url": "/Insights/SetStorageRetention",
+   "params": []
+  },
+  {
+   "name": "playfab_authentication_get_entity_token",
+   "url": "/Authentication/GetEntityToken",
+   "params": []
+  },
+  {
+   "name": "playfab_client_advertising_attribute_install",
+   "url": "/Client/AttributeInstall",
+   "params": []
+  },
+  {
+   "name": "playfab_client_characters_get_all_users_characters",
+   "url": "/Client/GetAllUsersCharacters",
+   "params": []
+  },
+  {
+   "name": "playfab_client_friends_get_friends_list",
+   "url": "/Client/GetFriendsList",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_get_user_data",
+   "url": "/Client/GetUserData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_update_user_data",
+   "url": "/Client/UpdateUserData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_get_user_read_only_data",
+   "url": "/Client/GetUserReadOnlyData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_get_user_publisher_data",
+   "url": "/Client/GetUserPublisherData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_update_user_publisher_data",
+   "url": "/Client/UpdateUserPublisherData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_player_data_get_user_publisher_read_only_data",
+   "url": "/Client/GetUserPublisherReadOnlyData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_shared_group_create_shared_group",
+   "url": "/Client/CreateSharedGroup",
+   "params": []
+  },
+  {
+   "name": "playfab_client_title_data_get_title_data",
+   "url": "/Client/GetTitleData",
+   "params": []
+  },
+  {
+   "name": "playfab_client_title_data_get_title_news",
+   "url": "/Client/GetTitleNews",
+   "params": []
+  },
+  {
+   "name": "playfab_client_trading_get_player_trades",
+   "url": "/Client/GetPlayerTrades",
+   "params": []
+  },
+  {
+   "name": "playfab_client_trading_open_trade",
+   "url": "/Client/OpenTrade",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_find_lobbies",
+   "url": "/Lobby/FindLobbies",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_find_friend_lobbies",
+   "url": "/Lobby/FindFriendLobbies",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_join_lobby",
+   "url": "/Lobby/JoinLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_leave_lobby",
+   "url": "/Lobby/LeaveLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_multiplayer_lobby_update_lobby",
+   "url": "/Lobby/UpdateLobby",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_get_global_policy",
+   "url": "/Profile/GetGlobalPolicy",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_get_profile",
+   "url": "/Profile/GetProfile",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_set_display_name",
+   "url": "/Profile/SetDisplayName",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_set_global_policy",
+   "url": "/Profile/SetGlobalPolicy",
+   "params": []
+  },
+  {
+   "name": "playfab_profiles_set_profile_language",
+   "url": "/Profile/SetProfileLanguage",
+   "params": []
+  }
+ ],
+ "constructors": [
+  {
+   "name": "PlayFabGameServerIdentityAuthenticateGameServerWithCustomIdArgsRequired",
+   "fields": [
+    "CustomId"
+   ]
+  },
+  {
+   "name": "PlayFabGameServerIdentityAuthenticateGameServerWithCustomIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "EncryptedRequest"
+   ]
+  },
+  {
+   "name": "PlayFabGameServerIdentityDeleteArgsRequired",
+   "fields": [
+    "Entity"
+   ]
+  },
+  {
+   "name": "PlayFabGameServerIdentityDeleteArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabAuthenticationValidateEntityTokenArgsRequired",
+   "fields": [
+    "EntityToken"
+   ]
+  },
+  {
+   "name": "PlayFabAuthenticationValidateEntityTokenArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthAuthenticateSessionTicketArgsRequired",
+   "fields": [
+    "SessionTicket"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthAuthenticateSessionTicketArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithAndroidDeviceIdArgsRequired",
+   "fields": [
+    "AndroidDeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithAndroidDeviceIdArgsOptional",
+   "fields": [
+    "AndroidDevice",
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters",
+    "OS"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithBattleNetArgsRequired",
+   "fields": [
+    "IdentityToken"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithBattleNetArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithCustomIdArgsRequired",
+   "fields": [
+    "CustomId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithCustomIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithIosDeviceIdArgsRequired",
+   "fields": [
+    "DeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithIosDeviceIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "DeviceModel",
+    "InfoRequestParameters",
+    "OS"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithPsnArgsRequired",
+   "fields": [
+    "AuthCode",
+    "RedirectUri"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithPsnArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters",
+    "IssuerId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithServerCustomIdArgsRequired",
+   "fields": [
+    "ServerCustomId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithServerCustomIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithSteamIdArgsRequired",
+   "fields": [
+    "SteamId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithSteamIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithXboxArgsRequired",
+   "fields": [
+    "XboxToken"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithXboxArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithXboxIdArgsRequired",
+   "fields": [
+    "Sandbox",
+    "XboxId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthLoginWithXboxIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthSetPlayerSecretArgsRequired",
+   "fields": [
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabServerAuthSetPlayerSecretArgsOptional",
+   "fields": [
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddGenericIdArgsRequired",
+   "fields": [
+    "GenericId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddGenericIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddOrUpdateContactEmailArgsRequired",
+   "fields": [
+    "EmailAddress"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddOrUpdateContactEmailArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddUsernamePasswordArgsRequired",
+   "fields": [
+    "Email",
+    "Password",
+    "Username"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementAddUsernamePasswordArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetAccountInfoArgsOptional",
+   "fields": [
+    "Email",
+    "PlayFabId",
+    "TitleDisplayName",
+    "Username"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromFacebookIdsArgsRequired",
+   "fields": [
+    "FacebookIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromFacebookIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromFacebookInstantGamesIdsArgsRequired",
+   "fields": [
+    "FacebookInstantGamesIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromFacebookInstantGamesIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGameCenterIdsArgsRequired",
+   "fields": [
+    "GameCenterIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGameCenterIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGenericIdsArgsRequired",
+   "fields": [
+    "GenericIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGenericIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGoogleIdsArgsRequired",
+   "fields": [
+    "GoogleIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGoogleIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGooglePlaygamesPlayerIdsArgsRequired",
+   "fields": [
+    "GooglePlayGamesPlayerIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromGooglePlaygamesPlayerIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromKongregateIdsArgsRequired",
+   "fields": [
+    "KongregateIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromKongregateIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromNintendoServiceAccountIdsArgsRequired",
+   "fields": [
+    "NintendoAccountIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromNintendoServiceAccountIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromNintendoSwitchDeviceIdsArgsRequired",
+   "fields": [
+    "NintendoSwitchDeviceIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromNintendoSwitchDeviceIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromPsnAccountIdsArgsRequired",
+   "fields": [
+    "PSNAccountIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromPsnAccountIdsArgsOptional",
+   "fields": [
+    "IssuerId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromPsnOnlineIdsArgsRequired",
+   "fields": [
+    "PSNOnlineIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromPsnOnlineIdsArgsOptional",
+   "fields": [
+    "IssuerId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromSteamIdsArgsRequired",
+   "fields": [
+    "SteamStringIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromSteamIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromTwitchIdsArgsRequired",
+   "fields": [
+    "TwitchIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromTwitchIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromXboxLiveIdsArgsRequired",
+   "fields": [
+    "XboxLiveAccountIDs"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayfabIdsFromXboxLiveIdsArgsOptional",
+   "fields": [
+    "Sandbox"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayerCombinedInfoArgsRequired",
+   "fields": [
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayerCombinedInfoArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementGetPlayerProfileArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PlayFabId",
+    "ProfileConstraints"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkAndroidDeviceIdArgsRequired",
+   "fields": [
+    "AndroidDeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkAndroidDeviceIdArgsOptional",
+   "fields": [
+    "AndroidDevice",
+    "CustomTags",
+    "ForceLink",
+    "OS"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkAppleArgsRequired",
+   "fields": [
+    "IdentityToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkAppleArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkCustomIdArgsRequired",
+   "fields": [
+    "CustomId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkCustomIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkFacebookAccountArgsOptional",
+   "fields": [
+    "AccessToken",
+    "AuthenticationToken",
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkFacebookInstantGamesIdArgsRequired",
+   "fields": [
+    "FacebookInstantGamesSignature"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkFacebookInstantGamesIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkGameCenterAccountArgsRequired",
+   "fields": [
+    "GameCenterId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkGameCenterAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink",
+    "PublicKeyUrl",
+    "Salt",
+    "Signature",
+    "Timestamp"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkGoogleAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink",
+    "ServerAuthCode"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkGooglePlayGamesServicesAccountArgsRequired",
+   "fields": [
+    "ServerAuthCode"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkGooglePlayGamesServicesAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkIosDeviceIdArgsRequired",
+   "fields": [
+    "DeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkIosDeviceIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "DeviceModel",
+    "ForceLink",
+    "OS"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkKongregateArgsRequired",
+   "fields": [
+    "AuthTicket",
+    "KongregateId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkKongregateArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkNintendoServiceAccountArgsRequired",
+   "fields": [
+    "IdentityToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkNintendoServiceAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkNintendoSwitchDeviceIdArgsRequired",
+   "fields": [
+    "NintendoSwitchDeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkNintendoSwitchDeviceIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkOpenidConnectArgsRequired",
+   "fields": [
+    "ConnectionId",
+    "IdToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkOpenidConnectArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkPsnAccountArgsRequired",
+   "fields": [
+    "AuthCode",
+    "RedirectUri"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkPsnAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink",
+    "IssuerId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkSteamAccountArgsRequired",
+   "fields": [
+    "SteamTicket"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkSteamAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink",
+    "TicketIsServiceSpecific"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkTwitchArgsRequired",
+   "fields": [
+    "AccessToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkTwitchArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkXboxAccountArgsRequired",
+   "fields": [
+    "XboxToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementLinkXboxAccountArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementRemoveContactEmailArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementRemoveGenericIdArgsRequired",
+   "fields": [
+    "GenericId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementRemoveGenericIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ForceLink"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementReportPlayerArgsRequired",
+   "fields": [
+    "ReporteeId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementReportPlayerArgsOptional",
+   "fields": [
+    "Comment",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementSendAccountRecoveryEmailArgsRequired",
+   "fields": [
+    "Email"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementSendAccountRecoveryEmailArgsOptional",
+   "fields": [
+    "CustomTags",
+    "EmailTemplateId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkAndroidDeviceIdArgsOptional",
+   "fields": [
+    "AndroidDeviceId",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkAppleArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkCustomIdArgsOptional",
+   "fields": [
+    "CustomId",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkFacebookAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkFacebookInstantGamesIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "FacebookInstantGamesId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkGameCenterAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkGoogleAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkGooglePlayGamesServicesAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkIOSDeviceIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "DeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkKongreateArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkNintendoServiceAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkNintendoSwitchDeviceIdArgsOptional",
+   "fields": [
+    "CustomTags",
+    "NintendoSwitchDeviceId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkOpenIdConnectArgsRequired",
+   "fields": [
+    "ConnectionId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkOpenIdConnectArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkPsnAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkSteamAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkTwitchArgsOptional",
+   "fields": [
+    "AccessToken",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUnlinkXboxAccountArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUpdateAvatarUrlArgsRequired",
+   "fields": [
+    "ImageUrl"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUpdateAvatarUrlArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUpdateUserTitleDisplayNameArgsRequired",
+   "fields": [
+    "DisplayName"
+   ]
+  },
+  {
+   "name": "PlayFabClientAccountManagementUpdateUserTitleDisplayNameArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingGetAdPlacementsArgsRequired",
+   "fields": [
+    "AppId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingGetAdPlacementsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingReportAdActivityArgsRequired",
+   "fields": [
+    "Activity",
+    "PlacementId",
+    "RewardId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingReportAdActivityArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingRewardAdActivityArgsRequired",
+   "fields": [
+    "PlacementId",
+    "RewardId"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingRewardAdActivityArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWriteCharacterEventArgsRequired",
+   "fields": [
+    "CharacterId",
+    "EventName"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWriteCharacterEventArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWritePlayerEventArgsRequired",
+   "fields": [
+    "EventName"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWritePlayerEventArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWriteTitleEventArgsRequired",
+   "fields": [
+    "EventName"
+   ]
+  },
+  {
+   "name": "PlayFabClientAnalyticsWriteTitleEventArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthGetPhotonAuthenticationTokenArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthGetTitlePublicKeyArgsRequired",
+   "fields": [
+    "TitleSharedSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthGetTitlePublicKeyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithAndroidDeviceIdArgsOptional",
+   "fields": [
+    "AndroidDevice",
+    "AndroidDeviceId",
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "OS",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithAppleArgsRequired",
+   "fields": [
+    "IdentityToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithAppleArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithCustomIdArgsOptional",
+   "fields": [
+    "CustomId",
+    "CreateAccount",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "LoginTitlePlayerAccountEntity",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithEmailAddressArgsRequired",
+   "fields": [
+    "Email",
+    "Password"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithEmailAddressArgsOptional",
+   "fields": [
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithFacebookArgsOptional",
+   "fields": [
+    "AccessToken",
+    "AuthenticationToken",
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithFacebookInstantGamesIdArgsRequired",
+   "fields": [
+    "FacebookInstantGamesSignature"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithFacebookInstantGamesIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithGameCenterArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerId",
+    "PlayerSecret",
+    "PublicKeyUrl",
+    "Salt",
+    "Signature",
+    "Timestamp"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithGoogleAccountArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret",
+    "ServerAuthCode",
+    "SetEmail"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithGooglePlayGamesServicesArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret",
+    "ServerAuthCode"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithIosDeviceIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "DeviceId",
+    "DeviceModel",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "OS",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithKongregateArgsOptional",
+   "fields": [
+    "AuthTicket",
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithNintendoServiceAccountArgsRequired",
+   "fields": [
+    "IdentityToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithNintendoServiceAccountArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithNintendoSwitchDeviceIdArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "NintendoSwitchDeviceId",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithOpenidConnectArgsRequired",
+   "fields": [
+    "ConnectionId",
+    "IdToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithOpenidConnectArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithPsnArgsOptional",
+   "fields": [
+    "AuthCode",
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "IssuerId",
+    "PlayerSecret",
+    "RedirectUri"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithPlayfabArgsRequired",
+   "fields": [
+    "Username",
+    "Password"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithPlayfabArgsOptional",
+   "fields": [
+    "CustomTags",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithSteamArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret",
+    "SteamTicket"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithTwitchArgsOptional",
+   "fields": [
+    "AccessToken",
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthLoginWithXboxArgsOptional",
+   "fields": [
+    "CreateAccount",
+    "CustomTags",
+    "EncryptedRequest",
+    "InfoRequestParameters",
+    "PlayerSecret",
+    "XboxToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthRegisterPlayfabUserArgsRequired",
+   "fields": [
+    "Email",
+    "Password",
+    "Username"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthRegisterPlayfabUserArgsOptional",
+   "fields": [
+    "CustomTags",
+    "DisplayName",
+    "InfoRequestParameters"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthSetPlayerSecretArgsRequired",
+   "fields": [
+    "EncryptedRequest",
+    "PlayerSecret"
+   ]
+  },
+  {
+   "name": "PlayFabClientAuthSetPlayerSecretArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataGetArgsRequired",
+   "fields": [
+    "CharacterId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataGetArgsOptional",
+   "fields": [
+    "CustomTags",
+    "IfChangedFromVersion",
+    "Keys",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataGetReadOnlyDataArgsRequired",
+   "fields": [
+    "CharacterId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataGetReadOnlyDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "IfChangedFromVersion",
+    "Keys",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataUpdateArgsRequired",
+   "fields": [
+    "CharacterId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharacterDataUpdateArgsOptional",
+   "fields": [
+    "CustomTags",
+    "KeysToDelete",
+    "Permission"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetCharacterLeaderboardArgsRequired",
+   "fields": [
+    "StartPosition",
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetCharacterLeaderboardArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetLeaderboardAroundCharacterArgsRequired",
+   "fields": [
+    "CharacterId",
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetLeaderboardAroundCharacterArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetLeaderboardForUserCharactersArgsRequired",
+   "fields": [
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetLeaderboardForUserCharactersArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGrantCharacterToUserArgsRequired",
+   "fields": [
+    "CharacterName",
+    "ItemId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGrantCharacterToUserArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersUpdateCharacterStatisticsArgsRequired",
+   "fields": [
+    "CharacterId"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersUpdateCharacterStatisticsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientContentGetDownloadUrlArgsRequired",
+   "fields": [
+    "Key"
+   ]
+  },
+  {
+   "name": "PlayFabClientContentGetDownloadUrlArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientFriendsAddArgsRequired",
+   "fields": [
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientFriendsAddArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificAndroidDevicePushNotificationRegistrationArgsRequired",
+   "fields": [
+    "DeviceToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificAndroidDevicePushNotificationRegistrationArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumeMicrosoftStoreEntitlementsArgsRequired",
+   "fields": [
+    "ServiceLabel"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumeMicrosoftStoreEntitlementsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumePs5EntitlementsArgsRequired",
+   "fields": [
+    "MarketplaceSpecificData"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumePs5EntitlementsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumePsnEntitlementsArgsRequired",
+   "fields": [
+    "ServiceLabel"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumePsnEntitlementsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumeXboxEntitlementsArgsRequired",
+   "fields": [
+    "XboxToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificConsumeXboxEntitlementsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRefreshPsnAuthTokenArgsRequired",
+   "fields": [
+    "AuthCode",
+    "RedirectUri"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRefreshPsnAuthTokenArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRegisterForIosPushNotificationArgsRequired",
+   "fields": [
+    "DeviceToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRegisterForIosPushNotificationArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRestoreIosPurchasesArgsRequired",
+   "fields": [
+    "ReceiptData"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificRestoreIosPurchasesArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateAmazonIapReceiptArgsRequired",
+   "fields": [
+    "PurchasePrice",
+    "ReceiptId",
+    "UserId"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateAmazonIapReceiptArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificGooglePlayPurchaseArgsRequired",
+   "fields": [
+    "ReceiptJson",
+    "Signature"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificGooglePlayPurchaseArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateIosReceiptArgsRequired",
+   "fields": [
+    "PurchasePrice",
+    "ReceiptData"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateIosReceiptArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateWindowsStoreReceiptArgsRequired",
+   "fields": [
+    "CurrencyCode",
+    "PurchasePrice",
+    "Receipt"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlatformSpecificValidateWindowsStoreReceiptArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayStreamGetPlayerTagsArgsRequired",
+   "fields": [
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayStreamGetPlayerTagsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetFriendLeaderboardArgsRequired",
+   "fields": [
+    "StartPosition",
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetFriendLeaderboardArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetFriendLeaderboardAroundPlayerArgsRequired",
+   "fields": [
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetFriendLeaderboardAroundPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetLeaderboardArgsRequired",
+   "fields": [
+    "StartPosition",
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetLeaderboardArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetLeaderboardAroundPlayerArgsRequired",
+   "fields": [
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetLeaderboardAroundPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetPlayerStatisticVersionsArgsRequired",
+   "fields": [
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementGetPlayerStatisticVersionsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetPlayerStatisticsArgsRequired",
+   "fields": [
+    "StatisticName"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetPlayerStatisticsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementUpdatePlayerStatisticsArgsRequired",
+   "fields": [
+    "Statistics"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataManagementUpdatePlayerStatisticsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientExecuteCloudScriptArgsRequired",
+   "fields": [
+    "FunctionName"
+   ]
+  },
+  {
+   "name": "PlayFabClientExecuteCloudScriptArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupDataGetDataArgsRequired",
+   "fields": [
+    "SharedGroupId"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupDataGetDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "KeysToDelete",
+    "Permission"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupDataUpdateDataArgsRequired",
+   "fields": [
+    "SharedGroupId"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupDataUpdateDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "KeysToDelete",
+    "Permission"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingAcceptArgsRequired",
+   "fields": [
+    "OfferingPlayerId",
+    "TradeId"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingAcceptArgsOptional",
+   "fields": [
+    "CustomTags",
+    "AcceptedInventoryInstanceIds",
+    "AllowedPlayerIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingGetTradeStatusArgsRequired",
+   "fields": [
+    "OfferingPlayerId",
+    "TradeId"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingGetTradeStatusArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyCreateLobbyArgsRequired",
+   "fields": [
+    "MaxPlayers",
+    "Owner",
+    "UseConnections",
+    "Members"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyCreateLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyDeleteLobbyArgsRequired",
+   "fields": [
+    "LobbyId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyDeleteLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyGetLobbyArgsRequired",
+   "fields": [
+    "LobbyId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyGetLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyInviteToLobbyArgsRequired",
+   "fields": [
+    "LobbyId",
+    "InviteeEntity",
+    "MemberEntity"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyInviteToLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinArrangedLobbyArgsRequired",
+   "fields": [
+    "ArrangementString",
+    "MaxPlayers",
+    "MemberEntity",
+    "UseConnections"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinArrangedLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinLobbyAsServerArgsRequired",
+   "fields": [
+    "ConnectionString",
+    "ServerEntity"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinLobbyAsServerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyLeaveLobbyAsServerArgsRequired",
+   "fields": [
+    "LobbyId",
+    "ServerEntity"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyLeaveLobbyAsServerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyRemoveMemberArgsRequired",
+   "fields": [
+    "PreventRejoin"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyRemoveMemberArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbySubscribeToLobbyResourceArgsRequired",
+   "fields": [
+    "EntityKey",
+    "PubSubConnectionHandle",
+    "ResourceId",
+    "SubscriptionVersion",
+    "Type"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbySubscribeToLobbyResourceArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUnsubscribeFromLobbyResourceArgsRequired",
+   "fields": [
+    "EntityKey",
+    "PubSubConnectionHandle",
+    "ResourceId",
+    "SubscriptionVersion",
+    "Type"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUnsubscribeFromLobbyResourceArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUpdateLobbyAsServerArgsRequired",
+   "fields": [
+    "LobbyId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUpdateLobbyAsServerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelAllMatchmakingTicketsForPlayerArgsRequired",
+   "fields": [
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelAllMatchmakingTicketsForPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelAllServerBackfillTicketsForPlayerArgsRequired",
+   "fields": [
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelAllServerBackfillTicketsForPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelMatchmakingTicketArgsRequired",
+   "fields": [
+    "QueueName",
+    "TicketId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelMatchmakingTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelServerBackfillTicketArgsRequired",
+   "fields": [
+    "QueueName",
+    "TicketId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCancelServerBackfillTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateMatchmakingTicketArgsRequired",
+   "fields": [
+    "Creator",
+    "GiveUpAfterSeconds",
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateMatchmakingTicketArgsOptional",
+   "fields": [
+    "MemberAttributes"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateServerBackfillTicketArgsRequired",
+   "fields": [
+    "GiveUpAfterSeconds",
+    "Members",
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateServerBackfillTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateServerMatchmakingTicketArgsRequired",
+   "fields": [
+    "GiveUpAfterSeconds",
+    "Members",
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingCreateServerMatchmakingTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetMatchArgsRequired",
+   "fields": [
+    "EscapeObject",
+    "MatchId",
+    "QueueName",
+    "ReturnMemberAttributes"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetMatchArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetMatchmakingTicketArgsRequired",
+   "fields": [
+    "EscapeObject",
+    "QueueName",
+    "TicketId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetMatchmakingTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetQueueStatisticsArgsRequired",
+   "fields": [
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetQueueStatisticsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetServerBackfillTicketArgsRequired",
+   "fields": [
+    "EscapeObject",
+    "QueueName",
+    "TicketId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingGetServerBackfillTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingJoinMatchmakingTicketArgsRequired",
+   "fields": [
+    "Member",
+    "QueueName",
+    "TicketId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingJoinMatchmakingTicketArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingListMatchmakingTicketsForPlayerArgsRequired",
+   "fields": [
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingListMatchmakingTicketsForPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingListServerBackfillTicketsForPlayerArgsRequired",
+   "fields": [
+    "Entity",
+    "QueueName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingListServerBackfillTicketsForPlayerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingSubscribeToMatchmakingResourceArgsRequired",
+   "fields": [
+    "EntityKey",
+    "PubSubConnectionHandle",
+    "ResourceId",
+    "SubscriptionVersion",
+    "Type"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingSubscribeToMatchmakingResourceArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingUnsubscribeFromMatchmakingResourceArgsRequired",
+   "fields": [
+    "EntityKey",
+    "PubSubConnectionHandle",
+    "ResourceId",
+    "SubscriptionVersion",
+    "Type"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerMatchmakingUnsubscribeFromMatchmakingResourceArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetProfilesArgsRequired",
+   "fields": [
+    "Entities"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetProfilesArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetTitlePlayersFromMasterPlayerAccountIdsArgsRequired",
+   "fields": [
+    "MasterPlayerAccountIds"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetTitlePlayersFromMasterPlayerAccountIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetTitlePlayersFromXboxLiveIdsArgsRequired",
+   "fields": [
+    "Sandbox",
+    "XboxLiveIds"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementGetTitlePlayersFromXboxLiveIdsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementSetProfilePolicyArgsRequired",
+   "fields": [
+    "Entity",
+    "Statements"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesAccountManagementSetProfilePolicyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildAliasArgsRequired",
+   "fields": [
+    "AliasName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildAliasArgsOptional",
+   "fields": [
+    "BuildSelectionCriteria",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithCustomContainerArgsRequired",
+   "fields": [
+    "BuildName",
+    "MultiplayerServerCountPerVm",
+    "Ports",
+    "RegionConfigurations"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithCustomContainerArgsOptional",
+   "fields": [
+    "AreAssetsReadonly",
+    "ContainerFlavor",
+    "ContainerImageReference",
+    "ContainerRunCommand",
+    "CustomTags",
+    "GameAssetReferences",
+    "GameCertificateReferences",
+    "GameSecretReferences",
+    "LinuxInstrumentationConfiguration",
+    "Metadata",
+    "MonitoringApplicationConfiguration",
+    "ServerResourceConstraints",
+    "VmSize",
+    "VmStartupScriptConfiguration"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithManagedContainerArgsRequired",
+   "fields": [
+    "BuildName",
+    "GameAssetReferences",
+    "MultiplayerServerCountPerVm",
+    "Ports",
+    "RegionConfigurations",
+    "StartMultiplayerServerCommand"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithManagedContainerArgsOptional",
+   "fields": [
+    "AreAssetsReadonly",
+    "ContainerFlavor",
+    "CustomTags",
+    "GameCertificateReferences",
+    "GameSecretReferences",
+    "GameWorkingDirectory",
+    "InstrumentationConfiguration",
+    "Metadata",
+    "MonitoringApplicationConfiguration",
+    "ServerResourceConstraints",
+    "VmSize",
+    "VmStartupScriptConfiguration",
+    "WindowsCrashDumpConfiguration"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithProcessBasedServerArgsRequired",
+   "fields": [
+    "BuildName",
+    "GameAssetReferences",
+    "MultiplayerServerCountPerVm",
+    "Ports",
+    "RegionConfigurations",
+    "StartMultiplayerServerCommand"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateBuildWithProcessBasedServerArgsOptional",
+   "fields": [
+    "AreAssetsReadonly",
+    "CustomTags",
+    "GameCertificateReferences",
+    "GameSecretReferences",
+    "GameWorkingDirectory",
+    "InstrumentationConfiguration",
+    "IsOSPreview",
+    "LinuxInstrumentationConfiguration",
+    "Metadata",
+    "MonitoringApplicationConfiguration",
+    "OsPlatform",
+    "VmSize",
+    "VmStartupScriptConfiguration"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateRemoteUserArgsRequired",
+   "fields": [
+    "BuildId",
+    "Username",
+    "VmId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateRemoteUserArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ExpirationTime"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateTitleMultiplayerServersQuotaChangeArgsRequired",
+   "fields": [
+    "Changes"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerCreateTitleMultiplayerServersQuotaChangeArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Notes"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteAssetArgsRequired",
+   "fields": [
+    "FileName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteAssetArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildArgsRequired",
+   "fields": [
+    "BuildId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildAliasArgsRequired",
+   "fields": [
+    "AliasId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildAliasArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildRegionArgsRequired",
+   "fields": [
+    "BuildId",
+    "Region"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteBuildRegionArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteCertificateArgsRequired",
+   "fields": [
+    "Name"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteCertificateArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteContainerImageRepositoryArgsRequired",
+   "fields": [
+    "ImageName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteContainerImageRepositoryArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteRemoteUserArgsRequired",
+   "fields": [
+    "BuildId",
+    "Username",
+    "VmId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteRemoteUserArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteSecretArgsRequired",
+   "fields": [
+    "Name"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerDeleteSecretArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerEnableMultiplayerServersForTitleArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetAssetDownloadUrlArgsRequired",
+   "fields": [
+    "FileName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetAssetDownloadUrlArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetAssetUploadUrlArgsRequired",
+   "fields": [
+    "FileName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetAssetUploadUrlArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetBuildArgsRequired",
+   "fields": [
+    "BuildId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetBuildArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetBuildAliasArgsRequired",
+   "fields": [
+    "AliasId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetBuildAliasArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetContainerRegistryCredentialsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerServerDetailsArgsRequired",
+   "fields": [
+    "SessionId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerServerDetailsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerServerLogsArgsRequired",
+   "fields": [
+    "ServerId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerServerLogsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerSessionLogsBySessionIdArgsRequired",
+   "fields": [
+    "SessionId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetMultiplayerSessionLogsBySessionIdArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetRemoteLoginEndpointArgsRequired",
+   "fields": [
+    "BuildId",
+    "VmId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetRemoteLoginEndpointArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetTitleEnabledForMultiplayerServersStatusArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetTitleMultiplayerServersQuotaChangeArgsRequired",
+   "fields": [
+    "RequestId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetTitleMultiplayerServersQuotaChangeArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerGetTitleMultiplayerServersQuotasArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListArchivedMultiplayerServersArgsRequired",
+   "fields": [
+    "BuildId",
+    "Region"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListArchivedMultiplayerServersArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PageSize",
+    "SkipToken"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListMultiplayerServersArgsRequired",
+   "fields": [
+    "BuildId",
+    "Region"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListMultiplayerServersArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PageSize",
+    "SkipToken"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListVirtualMachineSummariesArgsRequired",
+   "fields": [
+    "BuildId",
+    "Region"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerListVirtualMachineSummariesArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PageSize",
+    "SkipToken"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerRequestMultiplayerServerArgsRequired",
+   "fields": [
+    "PreferredRegions",
+    "SessionId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerRequestMultiplayerServerArgsOptional",
+   "fields": [
+    "BuildAliasParams",
+    "BuildId",
+    "CustomTags",
+    "InitialPlayers",
+    "SessionCookie"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerRequestPartyServiceArgsRequired",
+   "fields": [
+    "NetworkConfiguration",
+    "PreferredRegions"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerRequestPartyServiceArgsOptional",
+   "fields": [
+    "CustomTags",
+    "PartyId",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerShutdownMultiplayerServerArgsRequired",
+   "fields": [
+    "SessionId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerShutdownMultiplayerServerArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildAliasArgsRequired",
+   "fields": [
+    "AliasId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildAliasArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildNameArgsRequired",
+   "fields": [
+    "BuildId",
+    "BuildName"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildNameArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildRegionArgsRequired",
+   "fields": [
+    "BuildId",
+    "BuildRegion"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildRegionArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildRegionsArgsRequired",
+   "fields": [
+    "BuildId",
+    "BuildRegions"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUpdateBuildRegionsArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUploadCertificateArgsRequired",
+   "fields": [
+    "GameCertificate"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUploadCertificateArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUploadSecretArgsRequired",
+   "fields": [
+    "GameSecret"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerServerUploadSecretArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabAuthenticationGetEntityTokenArgsOptional",
+   "fields": [
+    "AuthenticationContext",
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingAttributeInstallArgsRequired",
+   "fields": [
+    "Adid"
+   ]
+  },
+  {
+   "name": "PlayFabClientAdvertisingAttributeInstallArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientCharactersGetAllUsersCharactersArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientFriendsGetFriendsListArgsOptional",
+   "fields": [
+    "CustomTags",
+    "IncludeFacebookFriends",
+    "IncludeSteamFriends",
+    "XboxToken"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetUserDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Keys",
+    "IfChangedFromVersion",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataUpdateUserDataArgsRequired",
+   "fields": [
+    "Data"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataUpdateUserDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "KeysToDelete",
+    "Permission"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetUserReadOnlyDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Keys",
+    "IfChangedFromVersion",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetUserPublisherDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Keys",
+    "IfChangedFromVersion",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataUpdateUserPublisherDataArgsRequired",
+   "fields": [
+    "Data"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataUpdateUserPublisherDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "KeysToDelete",
+    "Permission"
+   ]
+  },
+  {
+   "name": "PlayFabClientPlayerDataGetUserPublisherReadOnlyDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Keys",
+    "IfChangedFromVersion",
+    "PlayFabId"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupCreateSharedGroupArgsRequired",
+   "fields": [
+    "SharedGroupId"
+   ]
+  },
+  {
+   "name": "PlayFabClientSharedGroupCreateSharedGroupArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabClientTitleDataGetTitleDataArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Keys",
+    "IfChangedFromVersion"
+   ]
+  },
+  {
+   "name": "PlayFabClientTitleDataGetTitleNewsArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Count",
+    "SkipCount"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingGetPlayerTradesArgsOptional",
+   "fields": [
+    "CustomTags",
+    "StatusFilter"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingOpenTradeArgsRequired",
+   "fields": [
+    "AllowedPlayerIds",
+    "OfferedInventoryInstanceIds",
+    "RequestedInventoryInstanceIds"
+   ]
+  },
+  {
+   "name": "PlayFabClientTradingOpenTradeArgsOptional",
+   "fields": [
+    "CustomTags",
+    "AcceptedInventoryInstanceIds",
+    "AllowedPlayerIds"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyFindLobbiesArgsOptional",
+   "fields": [
+    "CustomTags",
+    "Filter",
+    "OrderBy",
+    "PageSize",
+    "SkipToken"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyFindFriendLobbiesArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinLobbyArgsRequired",
+   "fields": [
+    "ConnectionString"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyJoinLobbyArgsOptional",
+   "fields": [
+    "CustomTags",
+    "MemberData"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyLeaveLobbyArgsRequired",
+   "fields": [
+    "LobbyId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyLeaveLobbyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUpdateLobbyArgsRequired",
+   "fields": [
+    "LobbyId"
+   ]
+  },
+  {
+   "name": "PlayFabMultiplayerLobbyUpdateLobbyArgsOptional",
+   "fields": [
+    "CustomTags",
+    "AccessPolicy",
+    "Data",
+    "MemberData",
+    "MembershipLock",
+    "OwnerMigrationPolicy",
+    "SearchPropertyValues"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesGetGlobalPolicyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesGetProfileArgsRequired",
+   "fields": [
+    "Entity"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesGetProfileArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ExpectedVersion"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetDisplayNameArgsRequired",
+   "fields": [
+    "DisplayName",
+    "Entity"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetDisplayNameArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ExpectedVersion"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetGlobalPolicyArgsRequired",
+   "fields": [
+    "Permissions"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetGlobalPolicyArgsOptional",
+   "fields": [
+    "CustomTags"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetProfileLanguageArgsRequired",
+   "fields": [
+    "Entity",
+    "Language"
+   ]
+  },
+  {
+   "name": "PlayFabProfilesSetProfileLanguageArgsOptional",
+   "fields": [
+    "CustomTags",
+    "ExpectedVersion"
+   ]
+  }
+ ]
+}

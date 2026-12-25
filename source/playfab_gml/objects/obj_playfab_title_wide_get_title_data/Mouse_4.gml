@@ -1,0 +1,12 @@
+playfab_client_title_data_get_title_data({},
+			function(data)
+			{
+				demo_show(data)
+				show_debug_message(data)
+			},
+			function(err)
+			{
+				demo_show(err)
+				show_debug_message(err)
+			}
+		)
