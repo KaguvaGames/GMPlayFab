@@ -5,7 +5,7 @@ The Party SDK is Microsoft's (PlayFab terms of service), so this repository does
 the exact packages the extension was built and tested with, from Microsoft's own servers (NuGet and the
 PlayFab/PlayFabParty GitHub releases). It checks every download and every file it writes against a SHA-256 hash.
 
-    python tools/fetch_party_sdk.py                    # every platform (about 165 MB of downloads)
+    python tools/fetch_party_sdk.py                    # every platform (about 177 MB of downloads)
     python tools/fetch_party_sdk.py --only windows mac
     python tools/fetch_party_sdk.py --check            # only check the files already in place
 
@@ -68,7 +68,24 @@ PACKAGES = {
         "extract": [
             ("Microsoft.PlayFab.Party.Cpp.Linux.Release/", f"{SDK}/Microsoft.PlayFab.Party.Cpp.Linux.Release/"),
         ],
-        "runtime": [],  # no Linux build of GMPlayFabParty yet
+        "runtime": [
+            ("Microsoft.PlayFab.Party.Cpp.Linux.Release/bin/libParty.so", f"{EXT}/libParty.so",
+             "c7ff8b7f85ea65ca65df38c0c512bbbc6fbd3de00508b378da8583a25c417200"),
+        ],
+    },
+    "ios": {
+        "version": "1.10.21",
+        "url": f"{GH}/v1.10.21/PlayFabParty.xcframework.zip",
+        "sha256": "add3f2ba89662371e48bc79004944208be20d35a245e58d4457a05ee0fce4f80",
+        "size": 11815587,
+        "extract": [
+            ("PlayFabParty.xcframework/", f"{SDK}/PlayFabParty.xcframework/"),
+        ],
+        # GameMaker takes an iOS framework as a zip of it in iOSSourceFromMac: Microsoft's own zip is exactly that
+        "runtime": [
+            ("@archive", f"{EXT}/iOSSourceFromMac/PlayFabParty.zip",
+             "add3f2ba89662371e48bc79004944208be20d35a245e58d4457a05ee0fce4f80"),
+        ],
     },
     "android": {
         "version": "1.10.23",
@@ -145,6 +162,9 @@ def install(name, pkg, archive):
         for member, dest, want in pkg["runtime"]:
             out = safe_dest(dest)
             os.makedirs(os.path.dirname(out), exist_ok=True)
+            if member == "@archive":  # the downloaded file itself
+                shutil.copyfile(archive, out)
+                continue
             with z.open(member) as src, open(out, "wb") as f:
                 shutil.copyfileobj(src, f, 1 << 20)
         print(f"{name} {pkg['version']}: {count} SDK files + {len(pkg['runtime'])} runtime files written")

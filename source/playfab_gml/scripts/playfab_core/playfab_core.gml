@@ -28,7 +28,7 @@
 // entity token. Server/Admin calls need the developer secret key, read ONLY from the environment variable
 // PLAYFAB_SERVER_SECRET_KEY (dedicated servers). Never put it in a client build, datafiles or the repository.
 
-#macro PLAYFAB_VERSION "2.0.0"
+#macro PLAYFAB_VERSION "2.1.0"
 #macro PLAYFAB_SESSION_FILE "playfab_session.dat"
 #macro PLAYFAB_FOLDER "PlayFab"
 #macro PLAYFAB_TITLE_ID playfab_get_title_id()

@@ -23,6 +23,8 @@ public final class GMPlayFabPartyBridge {
     public static native String __EXT_JNI__playfab_party_get_error_message(double error);
     public static native double __EXT_JNI__playfab_party_initialize(String title_id);
     public static native double __EXT_JNI__playfab_party_cleanup();
+    public static native double __EXT_JNI__playfab_party_is_initialized();
+    public static native double __EXT_JNI__playfab_party_extension_finish();
     public static native double __EXT_JNI__playfab_party_get_regions(ByteBuffer __ret_buffer, double __ret_buffer_length);
     public static native double __EXT_JNI__playfab_party_create_local_user(String entity_id, String entity_token);
     public static native String __EXT_JNI__playfab_party_local_user_get_entity_id();
@@ -129,4 +131,5 @@ public final class GMPlayFabPartyBridge {
     public static native double __EXT_JNI__playfab_party_set_callback_invitation_created(ByteBuffer __arg_buffer, double __arg_buffer_length);
     public static native double __EXT_JNI__playfab_party_set_callback_populate_available_text_to_speech_profiles_completed(ByteBuffer __arg_buffer, double __arg_buffer_length);
     public static native double __EXT_JNI__playfab_party_set_callback_unknown_state_change(ByteBuffer __arg_buffer, double __arg_buffer_length);
+    public static native double __EXT_JNI__playfab_party_set_callback_endpoint_message_received(ByteBuffer __arg_buffer, double __arg_buffer_length);
 }

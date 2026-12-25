@@ -15,6 +15,16 @@ for (var i = 1; i < parameter_count(); i++) {
 	if (parameter_string(i) == "-playfab_autotest") _on = true;// the Mac's "open" passes no environment
 	if (parameter_string(i) == "-playfab_title" && i + 1 < parameter_count()) _title = parameter_string(i + 1);
 }
+// Phones have neither: a test build may carry the included file playfab_autotest.txt (its first line: the title,
+// or empty for the extension option). The repository never has it; tools/test adds it to the copy it builds.
+if (!_on && file_exists("playfab_autotest.txt")) {
+	var _f = file_text_open_read("playfab_autotest.txt");
+	if (_f >= 0) {
+		_on = true;
+		if (!file_text_eof(_f)) _title = string_trim(file_text_read_string(_f));
+		file_text_close(_f);
+	}
+}
 if (!_on) {
 	instance_destroy();
 	exit;

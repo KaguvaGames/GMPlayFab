@@ -2023,6 +2023,14 @@
           "resourceType": "GMProxyFile",
           "resourceVersion": "2.0",
           "TargetMask": 1
+        },
+        {
+          "$GMProxyFile": "",
+          "%Name": "libGMPlayFabParty.so",
+          "name": "libGMPlayFabParty.so",
+          "resourceType": "GMProxyFile",
+          "resourceVersion": "2.0",
+          "TargetMask": 7
         }
       ],
       "resourceType": "GMExtensionFile",
@@ -2065,6 +2073,24 @@
       "resourceVersion": "2.0",
       "uncompress": false,
       "usesRunnerInterface": false
+    },
+    {
+      "$GMExtensionFile": "v1",
+      "%Name": "",
+      "constants": [],
+      "copyToTargets": 128,
+      "filename": "libParty.so",
+      "final": "",
+      "functions": [],
+      "init": "",
+      "kind": 1,
+      "name": "",
+      "origname": "",
+      "ProxyFiles": [],
+      "resourceType": "GMExtensionFile",
+      "resourceVersion": "2.0",
+      "uncompress": false,
+      "usesRunnerInterface": false
     }
   ],
   "gradleinject": null,
@@ -2081,7 +2107,26 @@
   "iosplistinject": null,
   "iosProps": true,
   "iosSystemFrameworkEntries": [],
-  "iosThirdPartyFrameworkEntries": [],
+  "iosThirdPartyFrameworkEntries": [
+    {
+      "$GMExtensionFrameworkEntry": "",
+      "%Name": "GMPlayFabParty.xcframework",
+      "embed": 0,
+      "name": "GMPlayFabParty.xcframework",
+      "resourceType": "GMExtensionFrameworkEntry",
+      "resourceVersion": "2.0",
+      "weakReference": false
+    },
+    {
+      "$GMExtensionFrameworkEntry": "",
+      "%Name": "PlayFabParty.xcframework",
+      "embed": 1,
+      "name": "PlayFabParty.xcframework",
+      "resourceType": "GMExtensionFrameworkEntry",
+      "resourceVersion": "2.0",
+      "weakReference": false
+    }
+  ],
   "license": "",
   "maccompilerflags": "",
   "maclinkerflags": "-ObjC",

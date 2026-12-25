@@ -19,5 +19,7 @@ source/playfab_sdk/
 tools/.party_sdk_cache/
 source/playfab_gml/extensions/GMPlayFabParty/PartyWin.dll
 source/playfab_gml/extensions/GMPlayFabParty/PlayFabPartyMac
+source/playfab_gml/extensions/GMPlayFabParty/libParty.so
 source/playfab_gml/extensions/GMPlayFabParty/AndroidSource/libs/*/libparty.so
 source/playfab_gml/extensions/GMPlayFabParty/AndroidSource/libs-aar/
+source/playfab_gml/extensions/GMPlayFabParty/iOSSourceFromMac/PlayFabParty.zip

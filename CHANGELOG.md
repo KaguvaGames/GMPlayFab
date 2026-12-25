@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.1.0 (2026-12-25)
+
+### GMPlayFabParty
+
+- **Linux.** New `libGMPlayFabParty.so`, built on Ubuntu 22.04 against Microsoft's Party SDK 1.10.17; Microsoft's
+  `libParty.so` loads from beside it. Self-test 64 passed, 0 failed, 4 skipped.
+- **iOS.** New `GMPlayFabParty.xcframework` (the same C++ core as the other platforms). The game embeds Microsoft's
+  `PlayFabParty.xcframework` 1.10.21 through the extension's framework entries. Self-test in the iOS simulator: 64
+  passed, 0 failed, 4 skipped.
+- **Android.** The libraries are rebuilt from this version's source (arm64-v8a, x86_64), and the Java glue is
+  regenerated with extgen: it lacked three functions the library registers (`playfab_party_is_initialized`,
+  `playfab_party_extension_finish`, the endpoint-message callback), so the bridge failed to load and every Party call
+  failed on Android. `GMPlayFabParty.java` now loads Microsoft's `libparty.so` itself: loaded only as a dependency,
+  its JNI_OnLoad never ran and `playfab_party_initialize` crashed. On the Android emulator every REST check passes and
+  Party starts; creating a network needs UDP, which the emulator lacks, so that part waits for a real phone.
+- **Microsoft's SDK.** `tools/fetch_party_sdk.py` now also fetches the iOS xcframework and puts Linux's `libParty.so`
+  beside the extension.
+
+### Tests
+
+- **Phones run the self-test** from the included file `playfab_autotest.txt` (its first line: the title), which the
+  test scripts add to the copy they build. The repository never has it.
+- New `tools/test/build_android.ps1` (APK signed with the debug key) and `tools/test/ios_sim.sh` (simulator, no
+  signing).
+
 ## 2.0.0 (2026-12-24)
 
 ### Demo

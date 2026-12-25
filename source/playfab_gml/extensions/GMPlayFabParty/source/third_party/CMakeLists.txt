@@ -113,15 +113,18 @@ elseif(APPLE)
   endif()
 
   if(_IS_IOS)
-    message(STATUS "iOS: PlayFab Party SDK (headers only for now)")
+    # GMPlayFabParty is a static library on iOS: only the headers are needed here. The app links Microsoft's
+    # PlayFabParty.xcframework itself (the extension's iOS framework entry, iOSSourceFromMac/PlayFabParty.zip,
+    # which tools/fetch_party_sdk.py puts there). Both slices carry the same headers.
+    message(STATUS "iOS: PlayFab Party headers from PlayFabParty.xcframework")
 
-    set(_PLAYFAB_INCLUDE_DIR "${PLAYFAB_SDK_ROOT}/PlayFabParty.iOS/include")
+    set(_PLAYFAB_INCLUDE_DIR "${PLAYFAB_SDK_ROOT}/PlayFabParty.xcframework/ios-arm64/PlayFabParty.framework/Headers")
 
     if(NOT EXISTS "${_PLAYFAB_INCLUDE_DIR}/Party.h")
       message(FATAL_ERROR
         "Missing PlayFab Party iOS header:\n"
         "  ${_PLAYFAB_INCLUDE_DIR}/Party.h\n"
-        "Check PLAYFAB_SDK_ROOT:\n"
+        "Run tools/fetch_party_sdk.py, or check PLAYFAB_SDK_ROOT:\n"
         "  ${PLAYFAB_SDK_ROOT}")
     endif()
 

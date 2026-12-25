@@ -28,6 +28,14 @@ public class GMPlayFabPartyInternal extends RunnerSocial {
     {
         return __EXT_JNI__playfab_party_cleanup();
     }
+    public double __EXT_NATIVE__playfab_party_is_initialized()
+    {
+        return __EXT_JNI__playfab_party_is_initialized();
+    }
+    public double __EXT_NATIVE__playfab_party_extension_finish()
+    {
+        return __EXT_JNI__playfab_party_extension_finish();
+    }
     public double __EXT_NATIVE__playfab_party_get_regions(ByteBuffer __ret_buffer, double __ret_buffer_length)
     {
         return __EXT_JNI__playfab_party_get_regions(__ret_buffer, __ret_buffer_length);
@@ -451,5 +459,9 @@ public class GMPlayFabPartyInternal extends RunnerSocial {
     public double __EXT_NATIVE__playfab_party_set_callback_unknown_state_change(ByteBuffer __arg_buffer, double __arg_buffer_length)
     {
         return __EXT_JNI__playfab_party_set_callback_unknown_state_change(__arg_buffer, __arg_buffer_length);
+    }
+    public double __EXT_NATIVE__playfab_party_set_callback_endpoint_message_received(ByteBuffer __arg_buffer, double __arg_buffer_length)
+    {
+        return __EXT_JNI__playfab_party_set_callback_endpoint_message_received(__arg_buffer, __arg_buffer_length);
     }
 }

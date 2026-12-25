@@ -33,8 +33,8 @@ carry it. One command downloads the exact versions the extension was built and t
 package and the PlayFab/PlayFabParty GitHub releases. It checks every file's SHA-256 hash:
 
 ```
-python tools/fetch_party_sdk.py                  # all platforms, about 165 MB
-python tools/fetch_party_sdk.py --only windows   # or: mac, linux, android
+python tools/fetch_party_sdk.py                  # all platforms, about 177 MB
+python tools/fetch_party_sdk.py --only windows   # or: mac, linux, android, ios
 python tools/fetch_party_sdk.py --check          # check what is already in place
 ```
 
@@ -42,8 +42,9 @@ python tools/fetch_party_sdk.py --check          # check what is already in plac
 |---|---|---|
 | Windows | 1.10.21 (NuGet) | `source/playfab_sdk/Microsoft.PlayFab.Party.Cpp.Windows`, `PartyWin.dll` beside the extension |
 | macOS | 1.10.5 | `source/playfab_sdk/PlayFabPartyMac.framework`, `PlayFabPartyMac` beside the extension |
-| Linux | 1.10.17 | `source/playfab_sdk/Microsoft.PlayFab.Party.Cpp.Linux.Release` |
+| Linux | 1.10.17 | `source/playfab_sdk/Microsoft.PlayFab.Party.Cpp.Linux.Release`, `libParty.so` beside the extension |
 | Android | 1.10.23 | `source/playfab_sdk/PlayFabParty.Android.Release`, `libparty.so` and the `.aar` in `AndroidSource` |
+| iOS | 1.10.21 | `source/playfab_sdk/PlayFabParty.xcframework`, Microsoft's zip as `iOSSourceFromMac/PlayFabParty.zip` |
 
 The REST functions (GMPlayFab) don't use it, but the demo project lists the Party files, so run the script before
 building the demo.
@@ -65,7 +66,9 @@ catalog, Firebase or Apple push. The screen says so when PlayFab answers that so
 ## Tests
 
 The self-test runs with `PLAYFAB_AUTOTEST=1` or `-playfab_autotest`, and `PLAYFAB_TITLE_ID=<your title>` or
-`-playfab_title <id>`. It writes `playfab_autotest_log.txt` to the save folder and then quits.
+`-playfab_title <id>`. Phones have neither: a test build carries the included file `playfab_autotest.txt` (its first
+line is the title), which `tools/test/build_android.ps1 -AutoTest` and `tools/test/ios_sim.sh` add to the copy they
+build. It writes `playfab_autotest_log.txt` to the save folder and then quits.
 
 - **Checks without a login:** every error path, such as not logged in, missing fields, wrong arguments, no secret key,
   an unknown title, cancel and timeout.
@@ -79,6 +82,9 @@ The self-test runs with `PLAYFAB_AUTOTEST=1` or `-playfab_autotest`, and `PLAYFA
 |---|---|
 | Windows 11 (2026-12-24) | 64 passed, 0 failed, 4 skipped |
 | macOS, Apple silicon (2026-12-24) | 64 passed, 0 failed, 4 skipped |
+| Ubuntu 22.04 libraries, run on Ubuntu 24.04 (2026-12-25) | 64 passed, 0 failed, 4 skipped |
+| iOS 27.2 simulator, iPhone 17 (2026-12-25) | 64 passed, 0 failed, 4 skipped |
+| Android 15 emulator, arm64 (2026-12-25) | 56 passed, 8 failed, 4 skipped: every REST check passes; Party starts, but the emulator can't send UDP, so creating a network fails (Party error 4202, no region) and the 7 network checks after it fail |
 
 Why the 4 checks were skipped:
 - Economy v2 inventory and catalog (2 checks): the catalog is not turned on for the test title.
@@ -86,10 +92,9 @@ Why the 4 checks were skipped:
 - A Party message arriving back: a device doesn't receive its own messages, so this needs a second device.
 
 **Never tried:**
-- **REST on the other platforms:** Linux, Android, iOS and HTML5. The code is plain GML with no native parts, but it
-  hasn't been run there.
-- **GMPlayFabParty on Android:** its library is an older build that doesn't match this version.
-- **GMPlayFabParty on Linux and iOS:** no library has been built.
+- **HTML5:** the REST code is plain GML with no native parts, but it hasn't been run in a browser.
+- **A real iPhone:** only the simulator so far.
+- **Party networks on a real Android phone:** the emulator can't send UDP, which Party needs to measure regions.
 - **Party between two real devices:** no voice or messages between two machines.
 - **Social and push sign-ins:** Apple, Google, Facebook and Game Center sign-in, and push notifications.
 - **YYC builds.**
@@ -100,9 +105,9 @@ Why the 4 checks were skipped:
 |---|---|---|
 | Windows | tested | tested |
 | macOS | tested | tested |
-| Linux | plain GML, not run | Microsoft ships an SDK; not built |
-| Android | plain GML, not run | old library, not updated |
-| iOS | plain GML, not run | not built |
+| Linux | tested | tested |
+| Android | tested (emulator) | rebuilt; starts on the emulator, networks need a real phone |
+| iOS | tested (simulator) | tested (simulator) |
 | HTML5 | plain GML, not run | no Party SDK for browsers |
 
 ## Support

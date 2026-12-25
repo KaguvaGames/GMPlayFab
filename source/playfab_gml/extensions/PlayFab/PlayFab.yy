@@ -14,7 +14,7 @@
   "copyToTargets":-1,
   "description":"",
   "exportToGame":true,
-  "extensionVersion":"2.0.0",
+  "extensionVersion":"2.1.0",
   "files":[],
   "gradleinject":"",
   "hasConvertedCodeInjection":true,
