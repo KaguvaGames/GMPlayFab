@@ -125,9 +125,9 @@ Rules:
 |---|---|---|
 | Windows x64 | `GMPlayFabParty.dll` + `PartyWin.dll` | built and autotested (windowspc) |
 | macOS (arm64 + x86_64) | `libGMPlayFabParty.dylib` + `PlayFabPartyMac` (the framework's binary, loaded from beside the dylib) | built and autotested (Mac mini, YoYo runner) |
-| Android (arm64-v8a, x86_64) | `AndroidSource` + Microsoft's Party AAR and `libparty.so` (loaded from Java first: see `GMPlayFabParty.java`) | rebuilt; on the emulator it starts, makes the local user and chat control; creating a network fails there (no UDP in the emulator, Party error 4202): needs a real phone |
+| Android (arm64-v8a, x86_64) | `AndroidSource` + Microsoft's Party AAR and `libparty.so` (loaded from Java first: see `GMPlayFabParty.java`) | built and autotested on a real Pixel 9 (64/0/4); on the emulator creating a network fails (no UDP there, Party error 4202) |
 | Linux x64 | `libGMPlayFabParty.so` (built on Ubuntu 22.04) + `libParty.so` beside it | built and autotested (Ubuntu VM) |
-| iOS | `GMPlayFabParty.xcframework` (static, native flavour) + Microsoft's `PlayFabParty.xcframework` (embedded) | built and autotested (iOS simulator); no real iPhone yet |
+| iOS | `GMPlayFabParty.xcframework` (static, native flavour) + Microsoft's `PlayFabParty.xcframework` (embedded) | built and autotested (real iPhone 13 and the iOS simulator) |
 | Xbox, PlayStation, Switch | Party for consoles comes through each platform's own SDK | not here |
 | HTML5 | no Party SDK | — |
 

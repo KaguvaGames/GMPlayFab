@@ -85,6 +85,8 @@ build. It writes `playfab_autotest_log.txt` to the save folder and then quits.
 | Ubuntu 22.04 libraries, run on Ubuntu 24.04 (2026-12-25) | 64 passed, 0 failed, 4 skipped |
 | iOS 27.2 simulator, iPhone 17 (2026-12-25) | 64 passed, 0 failed, 4 skipped |
 | Android 15 emulator, arm64 (2026-12-25) | 56 passed, 8 failed, 4 skipped: every REST check passes; Party starts, but the emulator can't send UDP, so creating a network fails (Party error 4202, no region) and the 7 network checks after it fail |
+| Real iPhone 13, iOS 27.2 (2026-12-25) | 64 passed, 0 failed, 4 skipped: real Party network created, joined, chat control connected, message sent, left |
+| Real Pixel 9, Android (2026-12-25) | 64 passed, 0 failed, 4 skipped: the 8 network checks that fail on the emulator all pass |
 
 Why the 4 checks were skipped:
 - Economy v2 inventory and catalog (2 checks): the catalog is not turned on for the test title.
@@ -93,8 +95,6 @@ Why the 4 checks were skipped:
 
 **Never tried:**
 - **HTML5:** the REST code is plain GML with no native parts, but it hasn't been run in a browser.
-- **A real iPhone:** only the simulator so far.
-- **Party networks on a real Android phone:** the emulator can't send UDP, which Party needs to measure regions.
 - **Party between two real devices:** no voice or messages between two machines.
 - **Social and push sign-ins:** Apple, Google, Facebook and Game Center sign-in, and push notifications.
 - **YYC builds.**
@@ -106,8 +106,8 @@ Why the 4 checks were skipped:
 | Windows | tested | tested |
 | macOS | tested | tested |
 | Linux | tested | tested |
-| Android | tested (emulator) | rebuilt; starts on the emulator, networks need a real phone |
-| iOS | tested (simulator) | tested (simulator) |
+| Android | tested (Pixel 9, emulator) | tested (Pixel 9); networks fail on the emulator (no UDP) |
+| iOS | tested (iPhone 13, simulator) | tested (iPhone 13, simulator) |
 | HTML5 | plain GML, not run | no Party SDK for browsers |
 
 ## Support

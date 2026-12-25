@@ -35,11 +35,10 @@
 ## Open
 
 - GMPlayFabParty for Android (2026-12-25): rebuilt, the Java glue regenerated, and `GMPlayFabParty.java` loads
-  Microsoft's `libparty.so` first (else PartyInitialize crashes: its JNI_OnLoad never ran). On the Android emulator: 56/8/4.
-  Every REST check passes; Party starts, but creating a network fails with 4202 (no region) because the emulator
-  can't send UDP. Next: the same APK (`tools/test/build_android.ps1 -AutoTest`) on a real phone.
-- Linux and iOS (2026-12-25): built and autotested, 64/0/4 on the Ubuntu VM and the iOS simulator. A real iPhone is
-  not tried yet. REST in HTML5: not run yet.
+  Microsoft's `libparty.so` first (else PartyInitialize crashes: its JNI_OnLoad never ran). Real Pixel 9: 64/0/4.
+  On the Android emulator 56/8/4: creating a network fails with 4202 (no region) because the emulator can't send UDP.
+- Linux and iOS (2026-12-25): built and autotested, 64/0/4 on the Ubuntu VM, the iOS simulator and a real iPhone 13.
+  REST in HTML5: not run yet. Party between two real devices: not tried.
 - Microsoft's Party SDK binaries are not in git. `tools/fetch_party_sdk.py` downloads them, at pinned versions with
   hashes checked (README, "Microsoft's Party SDK"). To move to a newer SDK, change the version, URL and hashes there,
   rebuild the native libraries, and run the self-tests again.

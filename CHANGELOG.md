@@ -14,7 +14,8 @@
   `playfab_party_extension_finish`, the endpoint-message callback), so the bridge failed to load and every Party call
   failed on Android. `GMPlayFabParty.java` now loads Microsoft's `libparty.so` itself: loaded only as a dependency,
   its JNI_OnLoad never ran and `playfab_party_initialize` crashed. On the Android emulator every REST check passes and
-  Party starts; creating a network needs UDP, which the emulator lacks, so that part waits for a real phone.
+  Party starts; creating a network needs UDP, which the emulator lacks. On a real Pixel 9 everything passes (64/0/4).
+- **Real phones.** iPhone 13 and Pixel 9: 64 passed, 0 failed, 4 skipped, with real Party networks.
 - **Microsoft's SDK.** `tools/fetch_party_sdk.py` now also fetches the iOS xcframework and puts Linux's `libParty.so`
   beside the extension.
 
