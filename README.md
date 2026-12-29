@@ -112,12 +112,12 @@ Why the 4 checks were skipped:
 
 ## Support
 
-GMPlayFab is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMPlayFab is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-Free to use, also in games you sell: put "Uses GMPlayFab by Kaguva Games" in the credits. See [LICENSE](LICENSE) and
+Free to use, also in games you sell: put "Uses GMPlayFab by Kaguva" in the credits. See [LICENSE](LICENSE) and
 [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
 
 PlayFab and PlayFab Party are trademarks of Microsoft. This project isn't made or approved by Microsoft.
